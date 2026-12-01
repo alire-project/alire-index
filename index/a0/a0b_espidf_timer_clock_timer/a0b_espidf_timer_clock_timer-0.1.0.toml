@@ -1,0 +1,35 @@
+name = "a0b_espidf_timer_clock_timer"
+version = "0.1.0"
+website = "https://github.com/godunko/a0b-espidf_timer_clock_timer"
+description = "A0B: Clock and Timer implementation on ESP-IDF Timer"
+long-description = """
+Provides implementation of `a0b-time` and `a0b-timer` on top of ESP-IDF timer.
+"""
+
+authors = ["Vadim Godunko"]
+maintainers = ["Vadim Godunko <vgodunko@gmail.com>"]
+maintainers-logins = ["godunko"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+tags = ["a0b", "embedded", "esp", "esp32", "espidf", "clock", "timer"]
+
+project-files = ["a0b_time_platform.gpr", "a0b_timer_platform.gpr"]
+
+provides = ["a0b_time_platform=0.1.0", "a0b_timer_platform=0.1.0"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+generate_gpr = true
+
+[[actions]]
+type = "test"
+directory = "selftest"
+command = ["alr", "build"]
+
+[[depends-on]]
+espidfada = "^0.3.0"
+
+[origin]
+commit = "fd1c5d1b843f6ac11b57680253b0c10297ae8348"
+url = "git+https://github.com/godunko/a0b-espidf_timer_clock_timer.git"
+
