@@ -38,4 +38,3 @@ gnat = ">=15"
 [origin]
 commit = "28e7645f240dfaafd5f660716ee071f0358b0525"
 url = "git+https://github.com/joular/joularcore.git"
-
