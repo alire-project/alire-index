@@ -1,0 +1,27 @@
+name = "oherr"
+description = "A Rust-style Result type for Ada (oh, error!)."
+version = "0.2.0"
+
+authors = ["0xA672"]
+maintainers = ["0xA672 <Cero0xA672@outlook.com>"]
+licenses = "MIT OR Apache-2.0"
+website = "https://github.com/0xA672/oherr"
+tags = ["result", "error-handling", "functional", "rust", "either"]
+maintainers-logins = ["0xA672"]
+
+#  Actions are run by `alr test` in an environment where the selected
+#  toolchain is not necessarily on PATH (for instance when the crate uses an
+#  external GNAT plus an Alire-provided gprbuild), so go through `alr exec`,
+#  which sets the toolchain environment up.  The driver exits non-zero when a
+#  check fails, so `alr test` reports the failure.
+[[actions]]
+type = "test"
+command = ["alr", "exec", "--", "gprbuild", "-P", "tests/oherr_tests.gpr", "-p"]
+
+[[actions]]
+type = "test"
+command = ["alr", "exec", "--", "tests/bin/oherr_tests"]
+[origin]
+commit = "c802492902b391f71dc8c750f1cd16685a116662"
+url = "git+https://github.com/0xA672/oherr.git"
+
