@@ -1,0 +1,16 @@
+name = "bivouac_resample"
+description = "Sample-rate converter that degrades gracefully under CPU limits"
+version = "0.1.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+tags = ["audio", "resampling", "dsp", "embedded", "real-time"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/bivouac_resample-0.1.0.tgz"
+hashes = ["sha512:3e86894fb3e77a78d7556b2df580dc48e879076178312798866104ac6ee2df5c50b38edaff40966a29bbf9278350a931d3358005bd1313cfd4f18c86e5df05c5"]
