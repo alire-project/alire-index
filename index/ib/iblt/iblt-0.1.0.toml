@@ -1,0 +1,16 @@
+name = "iblt"
+description = "Invertible Bloom lookup table: find set differences, SPARK"
+version = "0.1.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+tags = ["iblt", "bloom", "reconciliation", "sync", "spark"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/iblt-0.1.0.tgz"
+hashes = ["sha512:d5dc3c65b9ba947683d304872fb12ca38eb39af58154a41971574a289de0cc88f289aabb93cb131a869ee5f859b834e322424babffd78e0477f93d9db2147006"]
