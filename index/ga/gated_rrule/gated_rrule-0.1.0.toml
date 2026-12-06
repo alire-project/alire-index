@@ -1,0 +1,16 @@
+name = "gated_rrule"
+description = "iCalendar RRULE expansion with noise-gate style batching"
+version = "0.1.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+tags = ["icalendar", "rrule", "rfc5545", "calendar", "scheduling"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/gated_rrule-0.1.0.tgz"
+hashes = ["sha512:c2ff6d5bc047bb113f38f6e0592146ffb251bc626077bce8bebeb54c1e76ea7283dab99af76623fc5e8d4a8ecca68210da1c916ef496716400456b7ecca73283"]
