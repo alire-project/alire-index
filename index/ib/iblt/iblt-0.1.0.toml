@@ -6,6 +6,7 @@ authors = ["Lilambd"]
 maintainers = ["Lilambd <hello@lilambd.com>"]
 maintainers-logins = ["Veniwol-Li-Lambd"]
 licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
 tags = ["iblt", "bloom", "reconciliation", "sync", "spark"]
 
 [[depends-on]]
