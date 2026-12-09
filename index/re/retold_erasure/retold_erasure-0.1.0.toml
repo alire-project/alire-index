@@ -1,0 +1,17 @@
+name = "retold_erasure"
+description = "Reed-Solomon erasure code (GF(256), Cauchy) with relay rebuild"
+version = "0.1.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
+tags = ["reed-solomon", "erasure-code", "fec", "storage", "networking"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/retold_erasure-0.1.0.tgz"
+hashes = ["sha512:cca5e332cc5f006286227d37aa96cfadaa11eaeb7c28946f1e665e8464e947d396ee752d1d1476a6ee284f62bce14fb690dd686ecb8569e508f100b4e4e53c6c"]
