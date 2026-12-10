@@ -1,0 +1,17 @@
+name = "lookahead_dither"
+description = "Audio bit-depth reduction: dither, noise shaping, look-ahead (SPARK)"
+version = "0.3.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
+tags = ["audio", "dsp", "dither", "quantization", "sound", "embedded", "spark"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/lookahead_dither-0.3.0.tgz"
+hashes = ["sha512:adea66e12dd8a6c10e97c8485f5d796c9aa1182c66108e12f557c3827d7b30a86675917f3a156619134c2a78e6aa154751bece31fc8f28724d160e2bca2ec0cf"]
