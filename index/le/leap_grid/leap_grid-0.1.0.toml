@@ -1,0 +1,17 @@
+name = "leap_grid"
+description = "Equal-area lat/lon cell index (geohash alternative) with radius cover"
+version = "0.1.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
+tags = ["geohash", "geospatial", "gis", "spatial-index", "grid"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/leap_grid-0.1.0.tgz"
+hashes = ["sha512:8909d00ff7c4ab108eb84a1c2db8b45b4e340e6203a06a5839c5d7390923b1d2a45a4eef48428ad304db298ca56ddf4c3f16830936f790e1517acf1ac7e8b968"]
