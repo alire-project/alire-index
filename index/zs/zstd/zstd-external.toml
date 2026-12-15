@@ -1,0 +1,14 @@
+description = "Zstandard - Fast real-time compression algorithm"
+name = "zstd"
+authors = ["Facebook"]
+
+maintainers = ["sagaert@adacore.com"]
+maintainers-logins = ["AldanTanneo"]
+
+[[external]]
+kind = "system"
+[external.origin."case(distribution)"]
+"debian|ubuntu" = ["libzstd-dev"]
+fedora = ["libzstd-devel"]
+homebrew = ["zstd"]
+msys2 = ["mingw-w64-x86_64-zstd"]
