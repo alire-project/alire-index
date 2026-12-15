@@ -1,0 +1,40 @@
+description = "An Ada graphical toolkit based on Gtk+"
+long-description = "This crate requires Gtk3+ >= 3.24.24"
+website = "https://github.com/adacore/gtkada"
+name = "gtkada"
+version = "27.0.0"
+authors = ["AdaCore"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+maintainers = ["chouteau@adacore.com", "reznikmm@gmail.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "reznikmm", "AldanTanneo"]
+project-files = ["src/gtkada.gpr"]
+tags = ["gtk", "gui"]
+
+[configuration]
+disabled = true
+
+# Prepend PATH with pkg-config directory to stabilize GitHub CI
+[[actions]]
+type = "post-fetch"
+command = ["bash", "-c", "PATH=${DISTRIB_ROOT}/mingw64/bin:${PATH} ./configure"]
+
+# Generate gtkada-intl.adb to be able to build with gtkada.gpr
+[[actions]]
+type = "post-fetch"
+command = ["make", "src/gtkada-intl.adb"]
+
+[[depends-on]]
+make = "*"
+pkg_config = "*"
+libgtk3 = ">=3.24.24"
+
+[gpr-externals]
+LIBRARY_TYPE = ["static", "static-pic", "relocatable"]
+
+# Update PATH on Windows to help deps find .DLL files
+[environment.'case(os)'.windows.PATH]
+append = "${CRATE_ROOT}/src/obj/gtkada/relocatable"
+
+[origin]
+url="https://github.com/AdaCore/gtkada/archive/refs/heads/release/gtk324/27.0.zip"
+hashes=['sha512:5a68902ccc1dd7ad3a85785762f3d4641b4d64a7e225b84ac05d2e94a797a68914cc7b5a4c27e0df9bcd2cd8c6a1322ab6da4feab1e92a4a7e8055896d497e93']
