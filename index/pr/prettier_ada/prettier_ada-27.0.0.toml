@@ -1,0 +1,27 @@
+description = "Port of the Prettier formatter to Ada"
+name = "prettier_ada"
+version = "27.0.0"
+authors = ["AdaCore"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+tags=["format", "formatter"]
+website = "https://github.com/AdaCore/prettier-ada"
+
+[configuration]
+disabled = true
+
+[gpr-externals]
+PRETTIER_ADA_BUILD_MODE = ["dev", "prod"]
+PRETTIER_ADA_LIBRARY_TYPE = ["static", "static-pic", "relocatable"]
+
+[gpr-set-externals]
+PRETTIER_ADA_BUILD_MODE = "prod"
+
+[[depends-on]]
+gnatcoll = "^27"
+vss_text = "^27"
+
+[origin]
+url="https://github.com/AdaCore/prettier-ada/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:2c582c656f8576af85a7ae96d831c4da114f35402a02d6427424e54870f3b21cb2ded08bda33a6ca71cb860e14e70ba777964034da12282d30e6cd0341fa1c3b']
