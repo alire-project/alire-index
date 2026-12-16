@@ -18,7 +18,9 @@ disabled = true
 
 [[depends-on]]
 gnatcoll_minimal = "~27.0.0"
+[depends-on.'case(os)'.linux]
 libgomp = "*"
+# on windows, macos: libgomp should already be packaged with GNAT/GCC
 
 [origin]
 url="https://github.com/AdaCore/gnatcoll-bindings/archive/refs/heads/release/27.0.tar.gz"
