@@ -1,0 +1,21 @@
+name = "meadowsweet"
+description = "Simple Ada MVC web framework"
+version = "0.2.0"
+
+authors = ["René Hartmann"]
+maintainers = ["René Hartmann <rhartmann@users.sourceforge.net>"]
+maintainers-logins = ["rehartmann"]
+licenses = "Apache-2.0"
+website = "https://github.com/rehartmann/meadowsweet"
+tags = ["mvc", "web"]
+
+[[depends-on]]
+servletada = "^1.8.2"
+
+[[depends-on]]
+gnatcoll_sql = "^25.0.0"
+
+[origin]
+commit = "ea899d6d653da5bea1f5382dff4f6188b7aea7dc"
+url = "git+https://github.com/rehartmann/meadowsweet.git"
+
