@@ -1,0 +1,25 @@
+name = "ricemath_teos10"
+version = "0.1.1"
+description = "TEOS-10 seawater density, sound speed and freezing in Ada 2022"
+long-description = """
+ricemath_teos10 is a native Ada 2022 library for people who work with seawater. You give it the salt content, the temperature and the pressure of the water. It tells you how heavy the water is, how fast sound travels in it and at what temperature it freezes. The numbers follow TEOS-10, the international standard for seawater.
+
+The main functions are: Gibbs and its derivatives, density (Rho, Rho_T), sound speed, the potential density anomalies (Sigma0 to Sigma4), enthalpy, entropy and heat capacity, Conservative and potential temperature, salinity conversion, ice properties, freezing temperature, N_Squared and Turner_Angle for stability, and Grav for gravity.
+
+The library has no dependency. It works with Float and Long_Float. A function returns a record with the value or the error, and it raises no exception for bad input.
+
+Read the user page at https://ricemath.com/teos10 for each function, its units, limits and an example.
+"""
+website = "https://ricemath.com/teos10"
+licenses = "MIT OR Apache-2.0"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["seawater", "oceanography", "teos-10", "thermodynamics", "science"]
+project-files = ["ricemath_teos10.gpr"]
+
+[origin]
+commit = "5aea2c4eb1bf68eb1f6abc8bde3f4a6c200a0369"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-teos10"
+
