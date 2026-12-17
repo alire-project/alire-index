@@ -1,0 +1,20 @@
+name = "ricemath_finite_math"
+description = "Finite math for money: loans, savings, interest and rates"
+long-description = """Finite math for money and for tables of numbers, in Ada 2022. It tells you what a savings plan is worth, what a loan payment is, how much interest you pay, how an asset loses value and how a chain of states moves in time. Main functions: future value, present value and payment (Fv, Pv, Pmt), the number of periods and the rate (Nper, Rate), net present value and internal rate of return (Npv, Irr, Mirr), annuities, loan schedules, depreciation, matrices, linear systems and Markov chains. Every function checks its inputs and returns an error value, not an exception. See https://ricemath.com/finitemath"""
+version = "0.1.1"
+website = "https://ricemath.com/finitemath"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["finance", "math", "loan", "interest", "matrix", "markov"]
+project-files = ["ricemath_finite_math.gpr"]
+
+[configuration]
+disabled = true
+
+[origin]
+commit = "ce6822f24e61a3da2cf1ce36978df5a54ddceb11"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-finite-math"
+
