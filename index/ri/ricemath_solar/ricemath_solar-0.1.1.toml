@@ -1,0 +1,28 @@
+name = "ricemath_solar"
+version = "0.1.1"
+description = "Sun position, sunlight and panel temperature for solar energy"
+long-description = """
+Ricemath_Solar helps you plan a solar energy system. It tells you where the Sun is for a place and time. It estimates how much sunlight reaches a solar panel. It also estimates how hot the panel gets.
+
+The main functions are Solar_Position, Sun_Rise_Transit_Set, Ineichen_Perez (clear sky), Erbs (split sunlight into direct and diffuse parts), the sky diffuse models of Hay and Davies, Reindl, Klucher and King, the incidence angle modifiers, and the cell temperature models of Sandia, Faiman and PVsyst.
+
+An error is a value, not an exception. The library has no dependency. It is a port of the Rust crate ricemath-solar.
+
+Read more at https://ricemath.com/solar
+"""
+website = "https://ricemath.com/solar"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["solar", "sun", "irradiance", "photovoltaic", "energy", "astronomy"]
+project-files = ["ricemath_solar.gpr"]
+
+[build-switches]
+"*".ada_version = "Ada2022"
+
+[origin]
+commit = "e75c9492bc7657bf484cb1f658af8e36d949a6e9"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-solar"
+
