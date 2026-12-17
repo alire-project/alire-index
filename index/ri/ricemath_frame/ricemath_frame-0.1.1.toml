@@ -1,0 +1,17 @@
+name = "ricemath_frame"
+version = "0.1.1"
+description = "Linear elastic plane frame and truss mechanics in Ada"
+long-description = """Ricemath_Frame finds displacements, support reactions and member forces of plane frames and plane trusses. The model is linear and elastic. You give nodes, members, supports and loads in one set of consistent units. The library gives back numbers; it makes no design checks. The main functions are Frame_Solve, Bar_Forces, Frame_Local_Stiffness, Fef_Uniform, Fef_Point, Section_Forces and Section_Deflection. The library is a port of the Rust crate ricemath-frame and gives the same results. Read the full guide at https://ricemath.com/frame"""
+website = "https://ricemath.com/frame"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["structural", "frame", "truss", "mechanics", "engineering"]
+project-files = ["ricemath_frame.gpr"]
+
+[origin]
+commit = "f47fc1b67eca886d68ca13328df58618a2031a6d"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-frame"
+
