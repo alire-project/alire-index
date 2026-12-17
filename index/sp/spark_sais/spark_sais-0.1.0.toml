@@ -1,0 +1,28 @@
+name = "spark_sais"
+description = "Verified suffix arrays and Burrows-Wheeler transforms for byte strings"
+long-description = """
+AI tools were used to generate Ada code and SPARK proof annotations for this
+library. GNATprove checks its functional contracts. Its suffix arrays and BWT
+outputs have also been checked against independent implementations."""
+version = "0.1.0"
+authors = ["Johannes Kanig"]
+maintainers = ["Johannes Kanig <johannes@kanig.org>"]
+maintainers-logins = ["kanigsson"]
+licenses = "MIT"
+website = "https://github.com/kanigsson/spark-world/tree/main/libs/spark-sais"
+tags = ["spark", "suffix-array", "bwt", "compression", "text"]
+project-files = ["spark_sais.gpr"]
+
+[configuration]
+disabled = true
+
+[[actions]]
+type = "test"
+# Alire 2.1 test actions need an explicit exec to put the selected tools on PATH.
+command = ["alr", "exec", "--", "sh", "scripts/test.sh"]
+
+[origin]
+commit = "3dded2a6bfdd643ec70871e952b9c75cd90a7719"
+subdir = "./libs/spark-sais/"
+url = "git+https://github.com/kanigsson/spark-world.git"
+
