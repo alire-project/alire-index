@@ -1,0 +1,23 @@
+name = "ricemath_arch_geom"
+description = "Building geometry in Ada: stairs, ramps, roofs, arcs, volumes, shade"
+long-description = """Calculations for computer programs that work with building shapes. \
+It works out lengths, areas and volumes from numbers that you give. \
+Main functions: roof pitch and rafter length, stair and ramp layouts and checks, \
+hip and valley lengths, roof and gable areas, polygon area and centroid, \
+volumes (prismoid, frustum, spherical cap, grid), arcs and window shade. \
+You choose the units and the limits. A function gives a result value, not an exception. \
+More at https://ricemath.com/archgeom"""
+version = "0.1.1"
+website = "https://ricemath.com/archgeom"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["geometry", "architecture", "building", "stairs", "roof"]
+project-files = ["ricemath_arch_geom.gpr"]
+
+[origin]
+commit = "2ba99263344ccd1ed95a8737ebcbecd51dc9ad50"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-arch-geom"
+
