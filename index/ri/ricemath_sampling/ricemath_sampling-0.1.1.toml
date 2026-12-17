@@ -1,0 +1,17 @@
+name = "ricemath_sampling"
+description = "Random samplers with checked inputs, for Ada 2022"
+long-description = """Random numbers in the patterns that simulations need: normal, exponential, gamma, beta, Weibull, Poisson and more. You supply the random bits. Every input is checked before a number is drawn, and a bad input gives an error value, not a crash. The main functions are Uniform_Open, Normal, Exponential, Gamma, Alias_Build and Alias_Sample, Choose_Sorted, Reservoir_Offer, Latin_Hypercube and Stratified. It works with Float and Long_Float. See https://ricemath.com/sampling"""
+version = "0.1.1"
+website = "https://ricemath.com/sampling"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["random", "sampling", "statistics", "simulation", "distributions"]
+project-files = ["ricemath_sampling.gpr"]
+
+[origin]
+commit = "c74e22921cdee7349cdcc58a3e405b77c18e4d04"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-sampling"
+
