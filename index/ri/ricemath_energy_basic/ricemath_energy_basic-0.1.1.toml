@@ -1,0 +1,17 @@
+name = "ricemath_energy_basic"
+version = "0.1.1"
+description = "Building energy sums: degree days, RC thermal models and air leakage"
+long-description = """Basic building energy sums in native Ada 2022. Use it to turn temperatures, wind speeds and air flows into one number, such as the heat that a house needs in a cold month. The main functions are heating and cooling degree days (mean, Met Office, triangle and sine methods, hourly, monthly and binned data), balance point and degree-day energy, infiltration and air changes per hour, stack and wind pressure with power-law leakage, and one-node and two-node RC thermal models. An error is a value, not an exception. Packages exist for Float and Long_Float. See https://ricemath.com/energybasic"""
+website = "https://ricemath.com/energybasic"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["energy", "building", "degree-days", "hvac", "thermal", "spark"]
+project-files = ["ricemath_energy_basic.gpr"]
+
+[origin]
+commit = "de053b417390b663333d8873330dc276040d07ae"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-energy-basic"
+
