@@ -1,0 +1,27 @@
+name = "ricemath_fluid_fittings"
+description = "Pipe fitting loss coefficients and differential pressure meters"
+long-description = """Ricemath Fluid Fittings is a library for pipe flow design. It tells you how much pressure a pipe fitting wastes, and how much fluid flows past a meter.
+
+Use it to size pumps and pipes. The K value of a fitting gives the pressure loss for a given speed.
+
+The main functions cover sudden expansions, contractions, diffusers, bends, pipe entrances and exits, orifice plates, nozzles and venturi nozzles, valve ratings (Cv, Kv and K), and the flow through a meter from its pressure difference.
+
+Every function checks its inputs. A bad input gives a clear error, not a wrong number. The library has no dependency, and it works with Float and Long_Float.
+
+See https://ricemath.com/fluidfittings for the full guide."""
+version = "0.1.1"
+website = "https://ricemath.com/fluidfittings"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["fluid", "pipe", "hydraulics", "engineering", "flow"]
+project-files = ["ricemath_fluid_fittings.gpr"]
+[configuration]
+disabled = true
+
+[origin]
+commit = "996a231411cfce62a6026882074e8383c245869c"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-fluid-fittings"
+
