@@ -1,0 +1,27 @@
+name = "ricemath_cgt"
+description = "Exact nimber, Grundy and surreal number arithmetic for game theory"
+long-description = """Exact combinatorial game theory arithmetic in Ada.
+
+The library works with whole numbers and dyadic fractions. It does not use floating point numbers for its results, so the results are exact.
+
+Use it to multiply and invert nimbers, to find the winning move in nim, to find the Grundy values and the period of subtraction games and octal games, to work with surreal numbers (birthday, simplest number, sign expansion), to find the value of Hackenbush positions, and to test the positions of Wythoff's game.
+
+This is a port of the Rust crate ricemath-cgt. Read more at https://ricemath.com/cgt
+"""
+version = "0.1.1"
+website = "https://ricemath.com/cgt"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["game-theory", "nimber", "surreal", "combinatorics", "spark"]
+project-files = ["ricemath_cgt.gpr"]
+
+[build-switches]
+"*".ada_version = "Ada2022"
+
+[origin]
+commit = "b1133ca7522116540110376dec879bfc909b2ae0"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-cgt"
+
