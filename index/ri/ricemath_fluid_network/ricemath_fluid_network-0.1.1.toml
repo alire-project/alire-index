@@ -1,0 +1,17 @@
+name = "ricemath_fluid_network"
+description = "Head loss, pump, tank and time-step hydraulics of pipe networks"
+long-description = """Ricemath_fluid_network calculates how water moves in a network of pipes, in native Ada 2022. Use it to find the head loss of a pipe, the head of a pump, the flow of an emitter or of a pressure-driven demand, and the level of a tank. It also runs a network through time. The main functions are Hazen_Williams_Loss, Manning_Loss, Minor_Loss, Pump_Gain, Emitter_Flow, Pressure_Demand, Tank_Step, Pattern_Factor and Eps_Run. The code has no other library to install. See https://ricemath.com/fluidnetwork"""
+version = "0.1.1"
+website = "https://ricemath.com/fluidnetwork"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["hydraulics", "water", "pipe", "network", "engineering", "simulation"]
+project-files = ["ricemath_fluid_network.gpr"]
+
+[origin]
+commit = "362899327e726ba6f585cd86585c3e966a9e6130"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-fluid-network"
+
