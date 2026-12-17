@@ -1,0 +1,24 @@
+name = "ricemath_sections"
+version = "0.1.1"
+description = "Section properties of plane shapes (Ada 2022 port)"
+licenses = "MIT OR Apache-2.0"
+project-files = ["ricemath_sections.gpr"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+
+authors = ["Kevin J. Rice"]
+website = "https://ricemath.com/sections"
+tags = ["geometry", "engineering", "sections", "ada2022"]
+long-description = """
+Measure plane cross sections for structural and mechanical work in Ada 2022.
+Find polygon area, centroid, second moments, elastic and plastic section moduli.
+Compute torsion constants and shift, rotate or find principal moments.
+Use Float or Long_Float. Geometry only, with errors returned as values.
+See https://ricemath.com/sections for the library and user guides.
+"""
+
+[origin]
+commit = "af61cd69789193d86f474ffba3ab8ea718320234"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-sections"
+
