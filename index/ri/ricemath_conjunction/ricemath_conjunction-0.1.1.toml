@@ -1,0 +1,17 @@
+name = "ricemath_conjunction"
+description = "Miss distance and collision probability of two space objects"
+long-description = """Two objects fly in space. Will they hit each other? This library helps you answer that question. You give it the position, the speed and the size of the uncertainty of each object. It tells you how close they come, when they come closest, and how likely a hit is. The main functions are Closest_Approach, Encounter_Plane, Pc_Chan, Pc_Foster and Pc_Max_Small_Radius. Errors are values, not exceptions. It is a native Ada 2022 port of the Rust crate and needs no other library. More: https://ricemath.com/conjunction"""
+version = "0.1.1"
+website = "https://ricemath.com/conjunction"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["conjunction", "collision", "space", "orbit", "probability"]
+project-files = ["ricemath_conjunction.gpr"]
+
+[origin]
+commit = "ef5de52fde8979de1dab4f0be08bd3d504cd3d6e"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-conjunction"
+
