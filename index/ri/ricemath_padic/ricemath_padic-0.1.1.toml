@@ -1,0 +1,23 @@
+name = "ricemath_padic"
+description = "Exact p-adic arithmetic with stated precision"
+long-description = """Exact p-adic arithmetic for Ada 2022. A p-adic number is a prime power times a unit, known up to a stated number of base-p digits. Each result keeps its stated precision, and an error is a value, not an exception.
+
+Use it for number theory work: exact sums, products and quotients, square roots, Hensel lifting of polynomial roots, base-p digits, rational reconstruction, valuations, and quadratic forms.
+
+Main functions: Add, Sub, Mul, Div, Inverse, Pow, From_Integer, From_Rational, Sqrt, Hensel_Lift, Valuation and Hilbert_Symbol.
+
+Read more at https://ricemath.com/padic"""
+version = "0.1.1"
+website = "https://ricemath.com/padic"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["math", "number-theory", "p-adic", "arithmetic", "spark"]
+project-files = ["ricemath_padic.gpr"]
+
+[origin]
+commit = "1574b4fa8f20bd85998b17b649c5e75c732b1f9e"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-padic"
+
