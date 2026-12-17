@@ -1,0 +1,22 @@
+name = "ricemath_units_glue"
+description = "Unit conversion glue for the ricemath crates (Ada 2022)"
+version = "0.1.1"
+licenses = "MIT OR Apache-2.0"
+project-files = ["ricemath_units_glue.gpr"]
+long-description = """
+Convert engineering values between units with a native Ada 2022 library.
+Read unit text, combine units, convert exact fractions and floating values,
+and check argument units for other ricemath libraries. Errors are values.
+See https://ricemath.com/unitsglue for the user guide.
+"""
+website = "https://ricemath.com/unitsglue"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["units", "conversion", "engineering", "ada2022"]
+
+[origin]
+commit = "a2ce3498cb09417f8312b4e7eedc2a0087e29c16"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-units-glue"
+
