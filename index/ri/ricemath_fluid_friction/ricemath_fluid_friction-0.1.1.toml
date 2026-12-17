@@ -1,0 +1,23 @@
+name = "ricemath_fluid_friction"
+description = "Darcy pipe friction factors and single-phase pressure drop in Ada"
+long-description = """
+Find how strongly a round pipe slows a liquid or gas.
+This native Ada 2022 library computes Darcy friction factors and single-phase pressure drop.
+Use Colebrook, Clamond, laminar and smooth-pipe laws, 28 explicit correlations, method selection and Darcy-Weisbach pressure loss.
+Choose the floating-point type with a generic package. Errors are values.
+See https://ricemath.com/fluidfriction for the library and user pages.
+"""
+version = "0.1.1"
+website = "https://ricemath.com/fluidfriction"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["fluid", "friction", "pipe", "engineering", "numerical"]
+project-files = ["ricemath_fluid_friction.gpr"]
+
+[origin]
+commit = "f3d3b32f98ff41611d905cfe9495d78cfc90ba85"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-fluid-friction"
+
