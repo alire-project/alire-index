@@ -1,0 +1,23 @@
+name = "ricemath_plates_shells"
+description = "Plates and shells: bending and membrane closed forms and series"
+version = "0.1.1"
+licenses = "MIT OR Apache-2.0"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+website = "https://ricemath.com/platesshells"
+tags = ["plate", "shell", "engineering", "mechanics", "physics"]
+project-files = ["ricemath_plates_shells.gpr"]
+long-description = """
+Arithmetic for flat plates and thin shells. A plate is a thin flat slab, such as a floor panel or a steel lid. A shell is a thin curved skin, such as a dome, a tank wall or a pipe. You give the size of the part, the material and the load. The library tells you how much the part bends and what forces and bending moments act inside it.
+
+Main functions: round and ring plates under a uniform, point or patch load; long pipe ends under an edge load; rectangular plates with the Navier and Levy series; membrane forces in spheres, cylinders, cones, ellipsoids, tori and domes. It works with Float and Long_Float and has no dependency.
+
+More at https://ricemath.com/platesshells
+"""
+
+[origin]
+commit = "5be57419defae87d9ea671f3858673f9cb51d930"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-plates-shells"
+
