@@ -1,0 +1,23 @@
+name = "ricemath_outdoor_sound"
+version = "0.1.1"
+description = "Outdoor sound: air loss, ground, barriers and spreading in Ada"
+long-description = """
+This library helps you estimate how much sound reaches a place outdoors.
+It calculates how sound changes as it crosses air, passes over ground, or meets a wall.
+The main functions give air absorption, spreading loss, ground effect, barrier loss, ray bending and the level at the receiver.
+Each function has a Float and a Long_Float form, and returns a result record that holds a value or an error.
+More at https://ricemath.com/outdoorsound
+"""
+website = "https://ricemath.com/outdoorsound"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["acoustics", "sound", "noise", "physics", "spark"]
+project-files = ["ricemath_outdoor_sound.gpr"]
+
+[origin]
+commit = "7d557d8e24ec0a4595d400b51fad7a196b6c6c6b"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-outdoor-sound"
+
