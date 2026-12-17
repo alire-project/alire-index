@@ -1,0 +1,19 @@
+name = "ricemath_optim_small"
+description = "Small optimization methods for Ada 2022: errors as values"
+long-description = """
+Find the lowest point of a function. This Ada 2022 library has searches for one input (golden section, bracketing and Brent), searches for several inputs without slopes (Nelder-Mead and Powell), least-squares curve fitting (Levenberg-Marquardt) and Cholesky tools for matrices. It works with Float and Long_Float. An error is a value, not an exception. See https://ricemath.com/optimsmall
+"""
+version = "0.1.1"
+website = "https://ricemath.com/optimsmall"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["optimization", "minimization", "least-squares", "numerical", "spark"]
+project-files = ["ricemath_optim_small.gpr"]
+
+[origin]
+commit = "bbb08a6e2c28adfb3c25b6e5d4005d88497f1d20"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-optim-small"
+
