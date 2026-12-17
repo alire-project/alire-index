@@ -1,0 +1,17 @@
+name = "ricemath_paraxial"
+description = "Paraxial optics: ray matrices, Gaussian beams, lenses, Seidel"
+long-description = """Paraxial optics for Ada 2022. The library does the maths of light that travels close to the axis of lenses and mirrors. Use it to find where a lens forms an image, how wide a laser beam is at a given distance, and how a system of lenses changes a beam. The main functions are ray transfer matrices (Propagation, Thin_Lens, Compose, System_Matrix, Trace_Ray), Gaussian beam functions (Rayleigh_Range, Beam_Radius, Transform_Q), thick and thin lens functions, cardinal points, chromatic functions and Seidel sums. Each function works with Float and Long_Float and returns a result or a clear error. See https://ricemath.com/paraxial for the full guide."""
+version = "0.1.1"
+website = "https://ricemath.com/paraxial"
+licenses = "MIT OR Apache-2.0"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["optics", "physics", "science", "laser", "lens"]
+project-files = ["ricemath_paraxial.gpr"]
+
+[origin]
+commit = "15ae4b08ce3a7fddc804b0155473023a66d99fe5"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-paraxial"
+
