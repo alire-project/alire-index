@@ -1,0 +1,25 @@
+name = "ricemath_mie"
+description = "Mie light scattering by a sphere, in Ada, with no allocation"
+version = "0.1.1"
+long-description = """
+Ricemath_Mie calculates how a single sphere scatters light. It is the Ada port of the ricemath-mie Rust crate.
+
+Give it the size parameter of the sphere and its complex refractive index relative to the medium. It returns the extinction, scattering and absorption efficiencies, the single-scattering albedo, the asymmetry, the radiation pressure and backscatter efficiencies, the lidar ratio, the two angular amplitudes, the Mueller matrix elements, the phase function and the linear polarization. It also has the Rayleigh limit for small spheres.
+
+An error is a value, not an exception. The library allocates nothing: the caller gives the work array. Each package is generic, so it works with Float and Long_Float.
+
+Read the user page and the full list of functions at https://ricemath.com/mie
+"""
+website = "https://ricemath.com/mie"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["mie", "scattering", "optics", "physics", "science"]
+project-files = ["ricemath_mie.gpr"]
+
+[origin]
+commit = "a21f456ea8c1894889b49353c94187653c719415"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-mie"
+
