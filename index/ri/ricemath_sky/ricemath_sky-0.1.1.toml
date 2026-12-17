@@ -1,0 +1,27 @@
+name = "ricemath_sky"
+description = "Sun, moon, time and sky coordinates for Ada, with rise and set times"
+long-description = """
+ricemath_sky gives Ada programs the positions of the Sun and the Moon, the
+phase of the Moon, and the times of sunrise, sunset, moonrise, moonset and
+twilight for a place on Earth. It also converts dates and times, and changes
+sky coordinates between ecliptic, equatorial, horizontal and galactic frames.
+Main functions: Julian_Day, Sun_Position, Moon_Position, Moon_Illumination,
+Sun_Rise_Set, Moon_Rise_Set, Twilight and Equatorial_To_Horizontal. All
+angles are in radians. A failed call returns an error value, not an
+exception. The library works with Float and Long_Float. Page and examples:
+https://ricemath.com/sky
+"""
+version = "0.1.1"
+website = "https://ricemath.com/sky"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["astronomy", "sun", "moon", "ephemeris", "science"]
+project-files = ["ricemath_sky.gpr"]
+
+[origin]
+commit = "6c05b958c10dc291ef8dbe7c61e3500fc77c3c55"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-sky"
+
