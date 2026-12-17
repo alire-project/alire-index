@@ -1,0 +1,23 @@
+name = "ricemath_roots"
+version = "0.1.1"
+description = "Generic Ada 2022 one-dimensional root finding"
+long-description = """
+ricemath_roots finds a zero of a one-dimensional function. You give it a function of one real number and an interval where the function changes sign, and it returns the input where the function is zero. It is written in Ada 2022 and has no dependency on another Ada library.
+
+The solvers are Brent, bisection, TOMS 748, Chandrupatla, ITP, Ridders, and safeguarded Newton and Halley methods. The bracket search finds an interval with a sign change when you do not have one. Pick Brent when you do not know which solver to use.
+
+The user guide is at https://ricemath.com/roots.
+"""
+licenses = "MIT OR Apache-2.0"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+website = "https://ricemath.com/roots"
+tags = ["root-finding", "numerics", "mathematics", "brent", "bisection", "newton"]
+project-files = ["ricemath_roots.gpr"]
+
+[origin]
+commit = "b1e82e57b5b04dc2f221efb9c5eafe3662925455"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-roots"
+
