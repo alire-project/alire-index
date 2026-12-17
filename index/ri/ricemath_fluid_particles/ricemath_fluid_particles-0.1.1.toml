@@ -1,0 +1,22 @@
+name = "ricemath_fluid_particles"
+version = "0.1.1"
+description = "Fluid particle drag, settling and fluidization in Ada 2022"
+long-description = """Ricemath Fluid Particles is a native Ada 2022 library for particles in a fluid. It tells you how fast a grain sinks, how much drag it feels and when a bed of grains starts to flow like a liquid.
+
+The main functions are the Reynolds and Archimedes numbers, sphere drag laws, terminal velocity, drag law dispatch, hindered settling, wall factors, fluidization and transient Stokes settling. Errors are returned as values and never raised. The package works with Float and Long_Float.
+
+More at https://ricemath.com/fluidparticles
+"""
+website = "https://ricemath.com/fluidparticles"
+licenses = "MIT OR Apache-2.0"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["physics", "fluid", "particle", "drag", "settling", "fluidization", "engineering"]
+project-files = ["ricemath_fluid_particles.gpr"]
+
+[origin]
+commit = "bae866970c2c3a5658ca17d314b0d83097a54d5e"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-fluid-particles"
+
