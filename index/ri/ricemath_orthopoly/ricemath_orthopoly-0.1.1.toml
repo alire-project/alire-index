@@ -1,0 +1,31 @@
+name = "ricemath_orthopoly"
+description = "Orthogonal polynomials and Gauss quadrature rules in Ada 2022"
+long-description = """
+Orthogonal polynomials and Gaussian quadrature for Ada 2022.
+
+Use it when you must integrate or fit a smooth curve and want few
+evaluation points. The library gives the value of a polynomial at a point,
+and the nodes and weights of a Gauss rule. It makes no memory requests.
+
+The main functions are Legendre_P, Chebyshev_T, Chebyshev_U, Hermite_H,
+Laguerre_L, Gegenbauer_C and Jacobi_P, each with its derivative and an _All
+form. Gauss_Legendre, Gauss_Chebyshev_T, Gauss_Chebyshev_U and
+Gauss_From_Recurrence give quadrature rules. It works with Float and
+Long_Float.
+
+Read more at https://ricemath.com/orthopoly
+"""
+version = "0.1.1"
+website = "https://ricemath.com/orthopoly"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["math", "polynomial", "quadrature", "numerical", "spark"]
+project-files = ["ricemath_orthopoly.gpr"]
+
+[origin]
+commit = "6b993b1f7fda461379f16a8e8e05a9e4ce256328"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-orthopoly"
+
