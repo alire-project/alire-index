@@ -1,0 +1,23 @@
+name = "ricemath_beams"
+description = "Closed-form beam formulas, a port of the Rust crate ricemath-beams"
+version = "0.1.1"
+licenses = "MIT OR Apache-2.0"
+project-files = ["ricemath_beams.gpr"]
+long-description = '''
+Calculate how beams bend and how their supports carry loads.
+Use influence lines, moving axle loads, continuous beams and a search for
+maximum moments and deflections. The native Ada 2022 API has Float and
+Long_Float instances and returns error values for invalid inputs.
+See https://ricemath.com/beams for the beam library and its language guides.
+'''
+website = "https://ricemath.com/beams"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["engineering", "beams", "structural", "mechanics"]
+
+[origin]
+commit = "d1ff6afcaa3efb3a9be9df1d5f1ca2fb1a659412"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-beams"
+
