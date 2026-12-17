@@ -1,0 +1,17 @@
+name = "ricemath_quad"
+description = "Numerical integration (QUADPACK family) in Ada 2022"
+long-description = "Ricemath Quad finds the area under a curve (a definite integral) from Ada code. It is a native Ada 2022 port of the Rust crate ricemath-quad. The main functions are Qag, Romberg, Tanh_Sinh, Exp_Sinh, Sinh_Sinh, Adaptive_Simpson, Gauss_Legendre, Gauss_Kronrod and the sampled rules Trapezoid, Trapezoid_X and Simpson. Each function returns the value, an error estimate and a status, or an error value. It works with Float and Long_Float. See https://ricemath.com/quad"
+version = "0.1.1"
+website = "https://ricemath.com/quad"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["integration", "numerical", "quadrature", "quadpack", "mathematics"]
+project-files = ["ricemath_quad.gpr"]
+
+[origin]
+commit = "0513d89aebd5fcee343fc9e120467ecd21de3e79"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-quad"
+
