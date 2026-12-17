@@ -1,0 +1,24 @@
+name = "ricemath_elliptic_modular"
+version = "0.1.1"
+description = "Elliptic and modular functions: Jacobi, theta, eta, complete integrals"
+licenses = "MIT OR Apache-2.0"
+project-files = ["ricemath_elliptic_modular.gpr"]
+long-description = """
+Native Ada 2022 elliptic, theta and modular functions for science and engineering.
+Calculate complete, incomplete and Carlson elliptic integrals, Jacobi functions
+and their inverses, nomes, theta functions and derivatives, Dedekind eta,
+Eisenstein series, the modular discriminant, Klein j and lattice invariants.
+Choose the real type with a generic package. Errors are returned as values.
+No Rust or C library is needed. See https://ricemath.com/elliptic.
+"""
+website = "https://ricemath.com/elliptic"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["math", "elliptic", "modular", "theta", "science"]
+
+[origin]
+commit = "7c591a5d2f31bbac0733e44ceed96f7b7b2acdbe"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-elliptic-modular"
+
