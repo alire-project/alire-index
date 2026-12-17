@@ -1,0 +1,23 @@
+name = "ricemath_stability"
+version = "0.1.1"
+description = "Elastic buckling of columns, beams and plates, in pure Ada 2022"
+long-description = """
+Ricemath_stability is an Ada 2022 library for elastic stability. It tells you the loads and stresses at which columns, beams and plates buckle. The results describe mechanics. They are not design strengths.
+
+The main functions are the Euler load of a column, secant and Johnson column stresses, effective length factors, lateral-torsional buckling moments, plate buckling coefficients and stresses, flexural-torsional buckling loads, and beam-column amplification factors.
+
+Each function checks its inputs and returns a value or an error. It does not raise an exception. The packages work with Float and with Long_Float. More at https://ricemath.com/stability
+"""
+website = "https://ricemath.com/stability"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["mechanics", "engineering", "buckling", "stability", "structural"]
+project-files = ["ricemath_stability.gpr"]
+
+[origin]
+commit = "cdbd9af944fc8a6c900a911e90b14fcab50dd382"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-stability"
+
