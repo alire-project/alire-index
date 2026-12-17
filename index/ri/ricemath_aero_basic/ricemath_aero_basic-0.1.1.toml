@@ -1,0 +1,23 @@
+name = "ricemath_aero_basic"
+description = "Airfoil shape and wing lift functions in native Ada 2022"
+long-description = """Basic aerodynamics for the shape and the lift of wings, in plain Ada 2022 with no other package.
+
+Give a few numbers and get the outline of a NACA 4-digit or 5-digit airfoil, the lift of a thin airfoil, a Joukowski airfoil, a straight wing (lifting line) or a swept wing (vortex lattice), and a dense linear solver.
+
+Each package is generic over Float or Long_Float. Errors are values, not exceptions.
+
+Home page and user guide: https://ricemath.com/aerobasic"""
+version = "0.1.1"
+website = "https://ricemath.com/aerobasic"
+licenses = "MIT OR Apache-2.0"
+project-files = ["ricemath_aero_basic.gpr"]
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["aerodynamics", "airfoil", "wing", "naca", "engineering"]
+
+[origin]
+commit = "c3bf800021a9dbaa3fd6a6b8b06e4a69de288eab"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-aero-basic"
+
