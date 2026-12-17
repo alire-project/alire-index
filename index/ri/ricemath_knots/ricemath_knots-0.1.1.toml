@@ -1,0 +1,24 @@
+name = "ricemath_knots"
+description = "Exact knot and braid invariants in Ada 2022"
+long-description = """Exact knot and link invariants in Ada 2022. You give a list of crossings or a braid word. The library returns exact whole numbers and polynomials that stay the same for the same knot. It uses no outside package and has no rounding error.
+
+Main functions: writhe, linking number, Alexander and Conway polynomials, knot determinant, Arf invariant, HOMFLY-PT polynomial, Fox colourings, braid closure and diagram moves.
+
+Read more at https://ricemath.com/knots"""
+version = "0.1.1"
+website = "https://ricemath.com/knots"
+licenses = "MIT OR Apache-2.0"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["knot", "knots", "braid", "topology", "mathematics", "polynomial"]
+project-files = ["ricemath_knots.gpr"]
+
+[configuration]
+disabled = true
+
+[origin]
+commit = "a626c4d56d4db6f20c9e4a8251bb2c31857462ba"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-knots"
+
