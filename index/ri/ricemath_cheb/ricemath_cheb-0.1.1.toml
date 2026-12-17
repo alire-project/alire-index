@@ -1,0 +1,19 @@
+name = "ricemath_cheb"
+description = "Chebyshev series: points, values, slopes, areas and sums (Ada 2022)"
+long-description = """
+Chebyshev series for smooth functions on an interval, in plain Ada 2022. A series is a short list of numbers that stores a curve. From the list you can read the curve at any point, find its slope and its area, and add or multiply two curves. The main routines make Chebyshev points, turn samples into a series and back, read a series with the Clenshaw method, take derivatives and integrals, add and multiply series, find eigenvalues of a Hessenberg table, and build a series from a function with an adaptive tolerance. Every routine reports a bad input as an error value, not as an exception. Use it for fast and accurate answers between known points. More at https://ricemath.com/cheb
+"""
+version = "0.1.1"
+website = "https://ricemath.com/cheb"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["chebyshev", "numerical", "interpolation", "approximation", "math"]
+project-files = ["ricemath_cheb.gpr"]
+
+[origin]
+commit = "d695d0b6e5944711706ac1f074741099d26331a5"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-cheb"
+
