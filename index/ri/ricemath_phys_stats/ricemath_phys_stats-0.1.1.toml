@@ -1,0 +1,17 @@
+name = "ricemath_phys_stats"
+description = "Significance, limits and intervals for counting experiments"
+long-description = """Statistics for experiments that count rare events, for example the flashes in a detector. You count events and you want to know if the count is only chance. The library gives you the significance of a count (Asimov_Discovery_Z, Discovery_P_Value, Li_Ma_Z), the limits and intervals for a signal mean (Upper_Limit, Lower_Limit, Central_Interval, Fc_Interval) and Poisson and normal probabilities. It is a native Ada 2022 package with no other dependency. It follows the Rust crate ricemath-phys-stats. More at https://ricemath.com/physstats"""
+version = "0.1.1"
+website = "https://ricemath.com/physstats"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["statistics", "physics", "poisson", "significance", "limits"]
+project-files = ["ricemath_phys_stats.gpr"]
+
+[origin]
+commit = "ebd5807ff7d18fbd91ec4b973c719f86594f330c"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-phys-stats"
+
