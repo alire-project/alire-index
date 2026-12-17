@@ -1,0 +1,28 @@
+name = "ricemath_graph_invariants"
+version = "0.1.1"
+description = "Exact graph invariants and counts for small graphs in Ada 2022"
+long-description = """
+Answers questions about small networks (graphs of at most 32 vertices).
+Most results are exact whole numbers, with no rounding. An error is a
+value, not an exception.
+
+Main functions: characteristic and Laplacian polynomials, spanning tree
+count, Tutte polynomial, matching, independence and clique numbers and
+polynomials, diameter, radius, girth and Wiener index, and counts of
+labeled graphs and trees.
+
+Home page and guide: https://ricemath.com/graphinv
+"""
+website = "https://ricemath.com/graphinv"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["graph", "graph-theory", "mathematics", "combinatorics", "spark"]
+project-files = ["ricemath_graph_invariants.gpr"]
+
+[origin]
+commit = "f11380cd255c9805ec3b29aa3e1a7d5eaaa19e5a"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-graph-invariants"
+
