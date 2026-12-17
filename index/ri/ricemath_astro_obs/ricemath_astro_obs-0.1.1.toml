@@ -1,0 +1,19 @@
+name = "ricemath_astro_obs"
+description = "Airmass, extinction, magnitudes and exposure sums for observers"
+version = "0.1.1"
+long-description = """
+Formulas for observers of the night sky, in Ada 2022. The package tells you how much air a star's light crosses (airmass), how much the air dims it (extinction and transmission), how bright it looks (magnitudes and flux density), where it stands (zenith distance and parallactic angle), how big it looks in a telescope (plate scale) and how long the camera must expose (signal to noise and exposure time). A call returns an error value. It never raises an exception. Full guide: https://ricemath.com/astroobs
+"""
+website = "https://ricemath.com/astroobs"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["astronomy", "astrophysics", "science", "photometry", "airmass"]
+project-files = ["ricemath_astro_obs.gpr"]
+
+[origin]
+commit = "6a0ca424206d8f88ad9c0d99ddd63ffa4ae30112"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-astro-obs"
+
