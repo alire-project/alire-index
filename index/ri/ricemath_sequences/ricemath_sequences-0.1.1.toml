@@ -1,0 +1,17 @@
+name = "ricemath_sequences"
+version = "0.1.1"
+description = "Exact integer sequences and number theory in Ada 2022"
+long-description = """Exact integer sequences and number theory for Ada. The library gives exact answers and never rounds. When an answer is too big for the number type, it returns an error and not a wrong number. Main functions: Fibonacci and Lucas numbers, binomial, Catalan, Bell and Stirling numbers, factorials, partitions, primes and the n-th prime, the binomial, Moebius and Euler transforms, and linear recurrences with Berlekamp-Massey. It uses no allocation and no dependency. See https://ricemath.com/sequences for the user page."""
+website = "https://ricemath.com/sequences"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["math", "integer", "sequences", "primes", "number-theory"]
+project-files = ["ricemath_sequences.gpr"]
+
+[origin]
+commit = "8d4acd66dc7832d511aaeee73867d98da27db515"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-sequences"
+
