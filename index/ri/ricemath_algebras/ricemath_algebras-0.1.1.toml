@@ -1,0 +1,17 @@
+name = "ricemath_algebras"
+version = "0.1.1"
+description = "Cayley-Dickson and related algebras, with errors as values"
+long-description = '''Arithmetic with complex numbers, quaternions, octonions, split numbers and dual numbers. Compute products, norms, inverses, powers, elementary functions and derivatives. Check algebra properties and find zero divisors. Native Ada 2022 with Float and Long_Float. See https://ricemath.com/algebras.'''
+website = "https://ricemath.com/algebras"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["mathematics", "algebra", "quaternions", "octonions", "dual-numbers"]
+project-files = ["ricemath_algebras.gpr"]
+
+[origin]
+commit = "81d67ef5bd9f347ec3b000c80c804f919749a635"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-algebras"
+
