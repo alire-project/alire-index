@@ -1,0 +1,17 @@
+name = "ricemath_gum"
+version = "0.1.1"
+description = "GUM measurement uncertainty for Float and Long_Float"
+long-description = "Measurement uncertainty by the GUM (JCGM 100) and its Supplement 1 (JCGM 101) for Ada 2022. It combines standard uncertainties, finds coverage factors and expanded uncertainty, and runs Monte Carlo trials. Main functions: Combined_Standard_Uncertainty, Coverage_Factor, Expanded_Uncertainty, Uncertainty_Budget and Monte_Carlo_Fixed. It has no C code and no other library. Home page: https://ricemath.com/gum"
+website = "https://ricemath.com/gum"
+licenses = "MIT OR Apache-2.0"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+tags = ["uncertainty", "measurement", "gum", "metrology", "statistics"]
+project-files = ["ricemath_gum.gpr"]
+
+[origin]
+commit = "d008a3907969ec3b3f521f17dd01c337a76e7b14"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-gum"
+
