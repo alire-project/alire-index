@@ -1,0 +1,20 @@
+name = "ricemath_thinfilm"
+version = "0.1.1"
+description = "Thin-film optics: reflectance, coatings, ellipsometry and colour"
+long-description = """Thin-film optics for Ada 2022. Many things have a very thin coating, such as lenses, eyeglasses, solar panels and mirrors. This library calculates how much light a coating reflects, how much goes through and how much it absorbs. The main functions are Fresnel coefficients, the Airy formula for one film, reflectance and transmittance of a multilayer stack, thick incoherent layers, quarter-wave and Bragg design, ellipsometry angles, and CIELAB colour. Errors are values, not exceptions. Home page: https://ricemath.com/thinfilm"""
+website = "https://ricemath.com/thinfilm"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["optics", "physics", "thin-film", "ellipsometry", "color"]
+project-files = ["ricemath_thinfilm.gpr"]
+
+[configuration]
+disabled = true
+
+[origin]
+commit = "fdf7c432452c92a87f8081ce60ac87bc1c0acff9"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-thinfilm"
+
