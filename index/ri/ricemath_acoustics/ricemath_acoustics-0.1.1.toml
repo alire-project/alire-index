@@ -1,0 +1,26 @@
+name = "ricemath_acoustics"
+description = "Acoustics functions with checked inputs: sound, rooms, levels, weighting"
+long-description = """Acoustics is the study of sound. This library does the sound math for you. It turns numbers about sound into answers: how loud a sound is, how long an echo lasts in a room, and how much sound a wall stops.
+
+The main functions cover the speed of sound and density of air, fractional-octave bands, decibel sums and means, sound levels over time, noise dose, room reverberation time (Sabine, Eyring, Millington), room modes, wall sound insulation, and A and C frequency weighting with filters.
+
+Each function checks its inputs and returns an error as a value, never a wrong number without a warning. It is a native Ada 2022 port of the Rust crate ricemath-acoustics.
+
+More at https://ricemath.com/acoustics"""
+version = "0.1.1"
+website = "https://ricemath.com/acoustics"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["acoustics", "sound", "audio", "decibel", "science"]
+project-files = ["ricemath_acoustics.gpr"]
+
+[build-switches]
+"*".ada_version = "Ada2022"
+
+[origin]
+commit = "27ee12d23ad7ed261a010ec92d67bb595e5aab7f"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-acoustics"
+
