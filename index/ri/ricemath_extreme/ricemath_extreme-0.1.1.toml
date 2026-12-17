@@ -1,0 +1,20 @@
+name = "ricemath_extreme"
+description = "Extreme value statistics: GEV and GPD, L-moments, return levels"
+long-description = "Ricemath Extreme is a library for extreme value statistics. Use it to fit and test the Generalised Extreme Value (GEV) and Generalised Pareto (GPD) distributions. It has densities, distribution functions, quantiles, moments, L-moments, likelihoods, maximum likelihood fits and return levels. It works with Float and Long_Float. More at https://ricemath.com/extreme"
+version = "0.1.1"
+website = "https://ricemath.com/extreme"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["statistics", "extreme-value", "mathematics", "gev", "gpd"]
+project-files = ["ricemath_extreme.gpr"]
+
+[configuration]
+disabled = true
+
+[origin]
+commit = "0720d8332334fadeec9cd7b05483c5e18068fb2b"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-extreme"
+
