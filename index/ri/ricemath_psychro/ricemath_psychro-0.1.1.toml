@@ -1,0 +1,17 @@
+name = "ricemath_psychro"
+description = "Psychrometric functions for moist air in SI and IP units"
+long-description = """Air always holds some water. This library does the sums about air and the water in it. You give it a few facts, such as the air temperature and the relative humidity. It gives you other facts, such as the dew point, the wet-bulb temperature, the humidity ratio, the enthalpy and the volume. Use it to design heating and cooling systems, to dry goods or to check the weather. It has 45 functions in SI units and in IP units, for Float and Long_Float. Main functions: Sat_Vap_Pres, Hum_Ratio_From_Rel_Hum, T_Dew_Point_From_Rel_Hum, T_Wet_Bulb_From_Rel_Hum and Calc_From_Rel_Hum. Each function returns a value or an error. None raises an exception. More at https://ricemath.com/psychro"""
+version = "0.1.1"
+website = "https://ricemath.com/psychro"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["psychrometrics", "moist-air", "humidity", "hvac", "physics"]
+project-files = ["ricemath_psychro.gpr"]
+
+[origin]
+commit = "00d0dc301b0f25258b8d1830bedb09b0d778a884"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-psychro"
+
