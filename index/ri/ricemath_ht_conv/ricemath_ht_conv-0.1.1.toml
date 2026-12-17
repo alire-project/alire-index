@@ -1,0 +1,26 @@
+name = "ricemath_ht_conv"
+version = "0.1.1"
+description = "Heat transfer correlations: Nusselt, friction, tube banks"
+long-description = """Heat transfer correlations for engineers, in plain Ada 2022.
+
+Use it to find the Nusselt number, the friction factor and the heat transfer coefficient for flow in pipes, over flat plates, cylinders and spheres, and across tube banks. It has laminar and turbulent correlations. Each function takes numbers in SI units and returns a number. A bad input raises an Ada exception with a clear message.
+
+The functions are a native Ada port of the Rust crate ricemath-ht-conv. The results match the Rust results.
+
+Main functions: pipe and duct flow, flat plate flow, cylinder and sphere flow, and tube bank flow.
+
+More information: https://ricemath.com/htconv
+"""
+website = "https://ricemath.com/htconv"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["heat-transfer", "engineering", "physics", "nusselt", "thermal"]
+project-files = ["ricemath_ht_conv.gpr"]
+
+[origin]
+commit = "20a173f8ee733ec41bd705fc44d2774691e37aed"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-ht-conv"
+
