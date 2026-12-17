@@ -1,0 +1,23 @@
+name = "ricemath_dynamics"
+description = "Structural dynamics: vibration, Newmark, spectra, modes (Ada 2022)"
+long-description = """Structural dynamics for engineers, in Ada 2022. The library tells you how a building, a bridge or a machine shakes. You describe the system with a few numbers and give the load or the ground movement. The library gives you the displacement, the velocity and the acceleration.
+
+The main functions are: free vibration, step, pulse and harmonic response, Newmark and central difference time histories, exact piecewise integration, response spectra, Rayleigh damping, natural modes, and SRSS and CQC modal combination.
+
+The library does not read files. You give it the output arrays, so it does not allocate memory. It works with Float and Long_Float.
+
+See https://ricemath.com/dynamics for the user page."""
+version = "0.1.1"
+website = "https://ricemath.com/dynamics"
+authors = ["Kevin J. Rice"]
+maintainers = ["Kevin J. Rice <info@ricemath.com>"]
+maintainers-logins = ["justanyone"]
+licenses = "MIT OR Apache-2.0"
+tags = ["dynamics", "vibration", "structural", "engineering", "earthquake"]
+project-files = ["ricemath_dynamics.gpr"]
+
+[origin]
+commit = "e7af8104e43c0c153d3e2d5751374929fcbf0532"
+subdir = "./ada/"
+url = "git+https://github.com/ricemath/ricemath-dynamics"
+
