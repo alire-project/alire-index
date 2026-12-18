@@ -1,0 +1,28 @@
+name = "langkit_support"
+description = "Runtime support library for Langkit-generated libraries"
+version = "27.0.0"
+
+authors = ["AdaCore"]
+maintainers = ["Pierre-Marie de Rodat <pmderodat@kawie.fr>", "chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["pmderodat", "Fabien-Chouteau", "AldanTanneo"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+website = "https://github.com/AdaCore/langkit"
+project-files = ["langkit/support/langkit_support.gpr"]
+
+[gpr-externals]
+LANGKIT_SUPPORT_BUILD_MODE = ["dev", "prod", "prof"]
+LANGKIT_SUPPORT_LIBRARY_TYPE = ["static", "relocatable", "static-pic"]
+
+[gpr-set-externals]
+LANGKIT_SUPPORT_BUILD_MODE = "prod"
+
+[[depends-on]]
+adasat = "^27"
+gnatcoll = "^27"
+gnatcoll_gmp = "^27"
+gnatcoll_iconv = "^27"
+prettier_ada = "^27"
+
+[origin]
+url="https://github.com/AdaCore/langkit/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:349df43d41b8660cce5eec75988d094e33840eddd32ee75641c6b2de287a09cb25fe0e49e7aefc74076a4ac17d8d75201bc49e9ed7a440ddfaedcc20e047175f']

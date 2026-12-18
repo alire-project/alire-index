@@ -1,0 +1,36 @@
+name = "gnattest"
+description = "Ada unit testing framework and generator"
+version = "27.0.0"
+
+authors = ["AdaCore"]
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+website = "https://github.com/AdaCore/gnattest"
+tags = ["libadalang", "gnattest", "testing"]
+project-files = ["src/build.gpr"]
+executables = ["gnattest"]
+
+[[depends-on]]
+libgpr2 = "^27"
+libadalang = "^27"
+templates_parser = "^27"
+
+[[actions]]
+type = "post-fetch"
+command = ["sed", "-i", "-e", "s/Version      : constant String := \"dev\";/Version      : constant String := \"27.0.0\";/", "utils-versions.ads"]
+directory = "src"
+
+[[actions]]
+type = "post-fetch"
+command = ["sed", "-i", "-e", "s/Current_Year : constant String := \"unknown\";/Current_Year : constant String := \"2026\";/", "utils-versions.ads"]
+directory = "src"
+
+[[actions]]
+type = "post-fetch"
+command = ["sed", "-i", "-e", "s/Build_Type : constant Gnat_Build_Type := Gnatpro;/Build_Type : constant Gnat_Build_Type := GPL;/", "utils-versions.ads"]
+directory = "src"
+
+[origin]
+url="https://github.com/AdaCore/gnattest/archive/refs/heads/release/27.0.zip"
+hashes=['sha512:e1182c2c441cce6f10c41da9baacb5cee4dcb731800ea266f4e9cdd88bf97702807ceacb1e9deec5db579bb0420ff9f469153a72ec2dd1197296e97200a03009']
