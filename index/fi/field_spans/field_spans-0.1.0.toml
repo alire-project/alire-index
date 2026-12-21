@@ -1,0 +1,13 @@
+name = "field_spans"
+description = "Zero-copy field spans for single-line quoted delimited records"
+version = "0.1.0"
+authors = ["Poyesh Software"]
+maintainers = ["Peyman GhaderKourehpaz <poyeshsoftware@gmail.com>"]
+maintainers-logins = ["poyeshsoftware"]
+licenses = "MIT"
+website = "https://github.com/poyeshsoftware/field_spans"
+tags = ["csv", "parser", "data"]
+
+[origin]
+url = "https://github.com/poyeshsoftware/field_spans/archive/refs/tags/v0.1.0.tar.gz"
+hashes = ["sha512:6f05ab7b22c974f415692a6f719481c163d3b05320d736cf38afd43e79c709ad1a14778774e516d100da19b4e0f0f3cd261074c8df95f5c94219e9f3f8d108a3"]
