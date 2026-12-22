@@ -1,0 +1,74 @@
+name				= "pico_ada_c01_blink"
+description			= "Chapter 1: Blinking LEDs - Getting Started on the Raspberry Pi Pico"
+long-description		= """My first steps into Ada programming on the Pico: from Jeremy Grosser's classic
+blink example through explicit pin control to using an external LED, plus thoughts on the elegant (but still
+experimental) Ravenscar profile.
+
+Starting simple with LED blinking in Ada - internal LED, external LED with proper renaming, and a look at why Ravenscar
+looks so clean (even if it's not quite ready for everyday use yet).
+
+Contained in Chapter 01 are:
+
+1. blink	     - Jeremy Grosser Ada sample
+2. sketch_01_1_blink - Chapter 1.1 Blink internal LED
+3. sketch_01_2_blink - Chapter 1.2 Blink external LED
+"""
+notes               = """
+Read the full tutorial at [Chapter 1: Blinking LEDs - Getting Started with Ada on the Raspberry Pi
+Pico](https://pi-ada-tutorial.sourceforge.io/pico_ada_c01_blink), [GNATdoc
+documentation](https://pi-ada-tutorial.sourceforge.io/gnatdoc/pico_doc/), [SourceForge
+repository](https://sourceforge.net/p/pi-ada-tutorial/code/ci/master/tree/pico_ada_c01_blink/)
+"""
+version				= "1.10.0"
+licenses			= "GPL-3.0-or-later"
+authors				= ["Martin Krischik <krischik@users.sourceforge.net>"]
+maintainers			= ["Martin Krischik <krischik@users.sourceforge.net>"]
+maintainers-logins		= ["krischik"]
+website				= "https://pi-ada-tutorial.sourceforge.io/pico_ada_c01_blink"
+tags				= ["raspberry", "pi", "pico", "rp2040", "ada2022", "embedded"]
+executables			= [
+    "blink",
+    "sketch_01_1_blink",
+    "sketch_01_2_blink"
+]
+
+[build-switches]
+"*".ada_version			= ["-gnat2022"]
+development.compile_checks	= "Warnings"
+development.contracts		= "Yes"
+development.runtime_checks	= "Overflow"
+release.compile_checks		= "Warnings"
+release.contracts		= "No"
+release.runtime_checks		= "Default"
+validation.compile_checks	= "Warnings"
+validation.contracts		= "Yes"
+validation.runtime_checks	= "Everything"
+
+# There is an issue in arm-eabi preventing preventing windows from building.
+# See https://github.com/alire-project/GNAT-FSF-builds/issues/116
+# Deactivating windows builds for now.
+[available.'case(os)']
+windows = false
+'...'   = true
+
+[[depends-on]]
+gnat_arm_elf			= "^16.1"
+light_rp2040			= "^16.1"
+pico_bsp			= "^2.2"
+pico_xbsp			= "^1.10"
+rp2040_hal			= "^2.7"
+
+[configuration.values]
+pico_xbsp.Event_Log_Output		= "uart"
+
+# vim: set textwidth=120 nowrap tabstop=8 shiftwidth=4 softtabstop=4 noexpandtab :
+# vim: set filetype=toml fileencoding=utf-8 fileformat=unix foldmethod=diff :
+# vim: set spell spelllang=en_gb :
+
+[origin]
+hashes = [
+"sha256:e90b476dd1c0838db72c494d86d2be029f569407a5d8427945164329261be511",
+"sha512:d4772ec87494d1d1a9ed3760b3ab16978e6eab9a44fec4f924a93d8aa231dec3c9c09bd2aac3a27d9c02b8dac6e762209efe82ea7019707601e6b1f6a63fc59e",
+]
+url = "https://sourceforge.net/projects/pi-ada-tutorial/files/Alire/pico_ada_c01_blink-1.10.0.tgz"
+
