@@ -52,11 +52,11 @@ windows = false
 '...'   = true
 
 [[depends-on]]
-gnat_arm_elf			= "^16.1"
-light_rp2040			= "^16.1"
-pico_bsp			= "^2.2"
-pico_xbsp			= "^1.10"
-rp2040_hal			= "^2.7"
+gnat_arm_elf			= "~16.1"
+light_rp2040			= "~16.1"
+pico_bsp			= "~2.2"
+pico_xbsp			= "~1.10"
+rp2040_hal			= "~2.7"
 
 [configuration.values]
 pico_xbsp.Event_Log_Output		= "uart"
