@@ -1,0 +1,17 @@
+name = "tempered_digest"
+description = "Streaming quantile sketch (t-digest) with log-odds tempered scale"
+version = "0.1.1"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
+tags = ["quantile", "t-digest", "statistics", "streaming", "sketch"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/tempered_digest-0.1.1.tgz"
+hashes = ["sha512:1c2769e594646a8c3e6de520479fb916a32bc08cb07d53217ffb65c3fef2758b7fe4a949f7b6fb14222eab7877a3b7939f09ccdc88a619cc0cc090bd89617fad"]
