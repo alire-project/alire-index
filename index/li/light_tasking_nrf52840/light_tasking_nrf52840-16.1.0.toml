@@ -1,0 +1,64 @@
+name = "light_tasking_nrf52840"
+description = "light-tasking runtime for the NRF52840 SoC"
+version = "16.1.0"
+
+long-description = """
+## Usage
+
+First edit your `alire.toml` file and add the following elements:
+ - Add `light_tasking_nrf52840` in the dependency list:
+   ```toml
+   [[depends-on]]
+   light_tasking_nrf52840 = "*"
+   ```
+
+Then edit your project file to add the following elements:
+ - "with" the run-time project file. With this, gprbuild will compile the run-time before your application
+   ```ada
+   with "runtime_build.gpr";
+   with "ravenscar_build.gpr";
+   ```
+ - Specify the `Target` and `Runtime` attributes:
+   ```ada
+      for Target use Runtime_Build'Target;
+      for Runtime ("Ada") use Runtime_Build'Runtime ("Ada");
+   ```
+"""
+
+authors = ["AdaCore", "Daniel King"]
+maintainers = ["Daniel King <damaki.gh@gmail.com>"]
+maintainers-logins = ["damaki"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+tags = ["embedded", "runtime"]
+website = "https://github.com/damaki/community-bb-runtimes"
+
+project-files = ['runtime_build.gpr', 'ravenscar_build.gpr']
+
+[configuration]
+generate_gpr = false
+generate_c = false
+output_dir = "gnat_user"
+
+[configuration.variables]
+Time_Base = { type = "Enum", values = ["RTC0", "RTC1", "RTC2"], default = "RTC2" }
+LFCLK_Src = { type = "Enum", values = ["Xtal", "RC", "Synth"], default = "Xtal" }
+Use_SWO_Trace = { type = "Boolean", default = true }
+Use_Reset_Pin = { type = "Boolean", default = true }
+
+Interrupt_Stack_Size = { type = "Integer", first = 1, default = 1024 }
+
+Text_IO = { type = "Enum", values = ["None", "Semihosting", "Segger_RTT"], default = "Semihosting" }
+Text_IO_RTT_Out_Buffer_Length = { type = "Integer", first = 2, default = 1024 }
+Text_IO_RTT_In_Buffer_Length = { type = "Integer", first = 2, default = 32 }
+Text_IO_RTT_Mode = { type = "Enum", values = [ "No_Block_Trim", "Block_When_Full" ], default = "No_Block_Trim" }
+
+[[depends-on]]
+gnat_arm_elf = "^16"
+
+[origin]
+hashes = [
+"sha256:27d4a4f07f68c02df3a923c71b8ecc064a3ab34ff3d88de41f8bdd0a04b9717e",
+"sha512:169c17dbbcbd12e6b9f7ca24343cfeb79a8adafd7e4cc21ca6cdc7509256f5eb79aff8f5b6ded85bacd9ac283e503ef6d3d4684bb06497452757558a6f8a3388",
+]
+url = "https://github.com/damaki/community-bb-runtimes/releases/download/v16.1.0/light-tasking-nrf52840-16.1.0.tar.gz"
+
