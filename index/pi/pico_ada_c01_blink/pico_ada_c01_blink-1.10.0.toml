@@ -52,14 +52,13 @@ windows = false
 '...'   = true
 
 [[depends-on]]
-gnat_arm_elf			= "~16.1"
-light_rp2040			= "~16.1"
-pico_bsp			= "~2.2"
-pico_xbsp			= "~1.10"
-rp2040_hal			= "~2.7"
+gnat_arm_elf			= "^16.1"
+light_rp2040			= "^16.1"
+pico_bsp			= "^2.2"
+pico_xbsp			= "^1.10"
+rp2040_hal			= "^2.7"
 
 [configuration.values]
-pico_xbsp.Event_Log_Output		= "uart"
 
 # vim: set textwidth=120 nowrap tabstop=8 shiftwidth=4 softtabstop=4 noexpandtab :
 # vim: set filetype=toml fileencoding=utf-8 fileformat=unix foldmethod=diff :
