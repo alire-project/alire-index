@@ -10,3 +10,9 @@ kind = "system"
 [external.origin.'case(distribution)']
 arch = ["zstd"]
 'debian|ubuntu' = ["libzstd-dev"]
+'centos|fedora|rhel|suse' = ["libzstd-devel"]
+gentoo = ["app-arch/zstd"]
+'homebrew|macports' = ["zstd"]
+
+[external.origin.'case(distribution)'.msys2.'case(host-arch)']
+x86-64 = ["mingw-w64-x86_64-zstd"]
