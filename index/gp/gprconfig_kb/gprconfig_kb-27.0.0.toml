@@ -1,0 +1,18 @@
+name = "gprconfig_kb"
+version = "27.0.0"
+description = "GPRCONFIG Knowledge Database"
+authors = ["AdaCore"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+website = "https://github.com/AdaCore/gprconfig_kb"
+project-files = []
+auto-gpr-with = false
+
+[configuration]
+disabled = true
+
+[origin]
+binary = true
+url = "https://github.com/AdaCore/gprconfig_kb/archive/refs/heads/release/27.0.tar.gz"
+hashes = ["sha512:03c006a1ca2858a6bdfa1a7f46f789adec7dba53cf4a078448e6993b8d14dfcee1f326611679bfe9d4032835da26789bc1bf7d50872686925bcd65563f280d34"]

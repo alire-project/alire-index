@@ -1,0 +1,47 @@
+name = "gnatformat"
+description = "Opinionated code formatter for the Ada language"
+version = "27.0.0"
+
+authors = ["AdaCore"]
+maintainers = ["Fabien Chouteau <chouteau@adacore.com>", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = "https://github.com/AdaCore/gnatformat"
+tags = ["formatting", "ada", "tool"]
+
+project-files = ["gnat/gnatformat_driver.gpr"]
+executables = ["gnatformat"]
+
+[gpr-externals]
+GNATFORMAT_BUILD_MODE = ["dev", "prod"]
+
+[gpr-set-externals]
+GNATFORMAT_BUILD_MODE = "prod"
+
+[configuration]
+disabled = true
+
+[[forbids]]
+libgnatformat = "*"
+
+[[depends-on]]
+gnatcoll_iconv = "^27"
+libadalang = "^27"
+prettier_ada = "^27"
+vss_text = "^27"
+vss_extra = "^27"
+
+[[actions]]
+type = "post-fetch"
+command = ["sed", "-i", "-e", "s/Version    : constant String := \"debug\"/Version    : constant String := \"27.0.0\"/", "gnatformat.ads"]
+directory = "src"
+
+[[actions]]
+type = "post-fetch"
+# set fake date (tag commit)
+command = ["sed", "-i", "-e", "s/Build_Date : constant String := \"debug\"/Build_Date : constant String := \"9d8211e\"/", "gnatformat.ads"]
+directory = "src"
+
+[origin]
+url="https://github.com/AdaCore/gnatformat/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:2cd8fc0d5f33cd4c174e2bb2dc7d895ee3a8a954823dfb8a73d817084327d07724c5be9d6216a5a89aa0d14f7eaa3b90929c9a593b126b2c200334d129d96b49']

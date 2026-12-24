@@ -1,0 +1,75 @@
+name = "vss_text"
+description = "A high level Unicode text processing library"
+
+long-description = """
+This crate is based on [`VSS`](https://github.com/AdaCore/VSS) (Virtual
+String System). VSS has been split into two crates:
+
+* [`vss_text`](https://alire.ada.dev/crates/vss_text) (this crate): a library
+  for Unicode text processing.
+* [`vss_extra`](https://alire.ada.dev/crates/vss_extra): libraries for handling
+  JSON, Regexp, XML and other features based on `vss_text`.
+
+Significant changes are planned in `vss_text` with the goal to make it a
+high-quality, high-performance library suitable for a wide range of
+applications.
+
+The changes include the following (non-exhaustive list):
+
+* API Changes
+  * Introduce an immutable string type.
+  * Repurpose the mutable `Virtual_String` type to a string builder type.
+  * Possibly rename the root package `VSS` to a new more appropriate name. Alire crate,
+    GPR project and repository names might change accordingly.
+* (done) Drop the support of multiple internal encodings in favor of a single internal
+  encoding (likely UTF-8) for improved performance.
+"""
+
+version = "27.0.0"
+tags = ["unicode", "string", "text"]
+
+authors = ["AdaCore"]
+maintainers = ["Vadim Godunko <vgodunko@gmail.com>", "Maxim Reznik <reznikmm@gmail.com>", "sagaert@adacore.com", "chouteau@adacore.com"]
+maintainers-logins = ["godunko", "reznikmm", "AldanTanneo", "Fabien-Chouteau"]
+licenses = "Apache-2.0"
+website = "https://github.com/AdaCore/vss-text"
+
+project-files = ["gnat/vss_text.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[configuration.variables]
+Max_Supported_Integer_Size = {type = "Enum", values = ["128", "64"], default = "128"}
+
+[build-switches]
+"*".ada_version = "Ada2022"
+
+[environment.'case(os)'.linux.LD_LIBRARY_PATH]
+append = "${CRATE_ROOT}/.libs/release/relocatable"
+[environment.'case(os)'.macos.DYLD_LIBRARY_PATH]
+append = "${CRATE_ROOT}/.libs/release/relocatable"
+[environment.'case(os)'.windows.PATH]
+append = "${CRATE_ROOT}/.libs/release/relocatable"
+
+[gpr-externals]
+VSS_OS = ["unix", "osx", "Windows_NT"]
+VSS_LIBRARY_TYPE = ["relocatable", "static", "static-pic"]
+
+[gpr-set-externals."case(os)".linux]
+VSS_OS = "unix"
+[gpr-set-externals."case(os)".macos]
+VSS_OS = "osx"
+[gpr-set-externals."case(os)".windows]
+VSS_OS = "Windows_NT"
+
+[gpr-set-externals]
+VSS_BUILD_PROFILE = "release"
+
+[[depends-on]]
+gnat = ">=16"
+
+[origin]
+url="https://github.com/AdaCore/vss-text/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:d8b9ef2ec045513f06c1fe1ad9a0a91ab6fba0db63a9fe57ab6070d8ee1b97269e8ababab4d0fd1ccefd4c49d20100483fc0a4d16d897858549eb294cf609714']
