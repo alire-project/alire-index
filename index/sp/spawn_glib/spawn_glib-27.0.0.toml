@@ -1,0 +1,30 @@
+name = "spawn_glib"
+description = "A simple library to spawn processes and communicate with them."
+long-description = "This is Glib integrated implementation of a spawn processes interface."
+version = "27.0.0"
+website = "https://github.com/AdaCore/spawn"
+authors = ["AdaCore"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+maintainers = ["Vadim Godunko <vgodunko@gmail.com>", "Max Reznik <reznikmm@gmail.com>", "chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["godunko", "reznikmm", "Fabien-Chouteau", "AldanTanneo"]
+project-files = ["gnat/spawn_glib.gpr"]
+tags = ["process", "launch", "pipe", "glib"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[[depends-on]]
+gtkada = "^27"
+
+[gpr-externals]
+SPAWN_OS = ["unix", "osx", "Windows_NT"]
+
+[gpr-set-externals.'case(os)']
+linux   = { SPAWN_OS = "unix" } # Compact table syntax is convenient in this case
+windows = { SPAWN_OS = "Windows_NT" }  # to see all enumeration values, one per row.
+macos   = { SPAWN_OS = "osx" }
+
+[origin]
+url="https://github.com/AdaCore/spawn/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:d8338b77150c4afacc20ec52845f150bbd38a3c487743a03c7af51c9a553423f7d0393bad6a82f7ecbca09da9d352cbab728f89ac0f17b6c6433d585a41300ec']
