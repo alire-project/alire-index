@@ -1,0 +1,38 @@
+name = "libadalang_tools"
+description = "Ada semantic analysis library extension and tools"
+version = "27.0.0"
+
+authors = ["AdaCore"]
+maintainers = ["Pierre-Marie de Rodat <pmderodat@kawie.fr>", "Max Reznik <reznik@adacore.com>", "sagaert@adacore.com"]
+maintainers-logins = ["pmderodat", "reznikmm", "AldanTanneo"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+website = "https://github.com/AdaCore/libadalang-tools"
+tags = ["libadalang", "static-analysis", "metric", "formatting", "generator", "gnatmetric", "gnatpp", "gnatstub"]
+project-files = ["src/lal_tools.gpr", "src/build.gpr"]
+executables = ["gnatmetric", "gnatpp", "gnatstub"]
+
+[gpr-set-externals]
+LALTOOLS_BUILD_MODE = "prod"
+
+[[depends-on]]
+libadalang = "^27"
+templates_parser = "^27"
+
+[[actions]]
+type = "post-fetch"
+command = ["sed", "-i", "-e", "s/Version      : constant String := \"dev\";/Version      : constant String := \"27.0.0\";/", "utils-versions.ads"]
+directory = "src"
+
+[[actions]]
+type = "post-fetch"
+command = ["sed", "-i", "-e", "s/Current_Year : constant String := \"unknown\";/Current_Year : constant String := \"2026\";/", "utils-versions.ads"]
+directory = "src"
+
+[[actions]]
+type = "post-fetch"
+command = ["sed", "-i", "-e", "s/Build_Type : constant Gnat_Build_Type := Gnatpro;/Build_Type : constant Gnat_Build_Type := GPL;/", "utils-versions.ads"]
+directory = "src"
+
+[origin]
+url="https://github.com/AdaCore/libadalang-tools/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:3a2a0e537f03c3cb40ec9bdb5d536315e855c46d0b9c8751cb04c22f4ab8a8800b402acc203d705d4d7f23d0ae0a17a0291bde79d17115f832c318d6205e3bb9']

@@ -1,0 +1,30 @@
+name = "startup_gen"
+version = "27.0.0"
+description = "Generates startup files (crt0 and linker script)"
+website = "https://github.com/AdaCore/startup-gen"
+authors = ["AdaCore"]
+executables = ["startup-gen"]
+licenses = "GPL-3.0-or-later"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+project-files = ["startup_gen.gpr"]
+tags = ["embedded", "zfp", "nostd"]
+
+[configuration]
+disabled = true
+
+[gpr-externals]
+STARTUP_GEN_BUILD_MODE = ["debug", "optimize"]
+STARTUP_GEN_COMPILE_CHECKS = ["enabled", "disabled"]
+STARTUP_GEN_RUNTIME_CHECKS = ["enabled", "disabled"]
+STARTUP_GEN_STYLE_CHECKS = ["enabled", "disabled"]
+STARTUP_GEN_CONTRACTS_CHECKS = ["enabled", "disabled"]
+
+[[depends-on]]
+gnatcoll = "^27"
+gnatcoll_projects = "^27"
+templates_parser = "^27"
+
+[origin]
+url="https://github.com/AdaCore/startup-gen/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:8dd9600e619d32710f9a02a5767edc5f608ebf53659a98ba0fc9ff687efbaf97165cc1f1e384d4542fe0d69de1ff318753f076c376a34715552e1e4710825c38']
