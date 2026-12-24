@@ -1,0 +1,34 @@
+name = "adasat"
+description = "Implementation of a DPLL-based SAT solver in Ada."
+long-description = """
+Main features:
+
+ - [X] Conflict analysis and backjumping
+ - [X] Two-watched literals scheme
+ - [X] Built-in support for At-Most-One constraints
+ - [X] Custom theories
+"""
+version = "27.0.0"
+website = "https://github.com/AdaCore/adasat"
+authors = ["AdaCore"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["chouteau", "roldak", "AldanTanneo"]
+tags = ["sat", "solver", "theories"]
+
+[configuration]
+disabled = true
+
+[gpr-externals]
+ADASAT_BUILD_MODE = ["dev", "prod", "prof"]
+
+[gpr-set-externals]
+ADASAT_BUILD_MODE = "prod"
+
+[[actions]]
+type = "post-fetch"
+command = ["sed", "-i", "-e", 's/, "-flto");/);/', "adasat.gpr"]
+
+[origin]
+url="https://github.com/AdaCore/AdaSAT/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:cfd840f053d69fd66335f7b56e3acc2584272f48c616f65ab233aecb10cb63d6532f859f3752b42664fd9f5d60a7939fcea81c66242715e99aeeb7cb20432139']
