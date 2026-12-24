@@ -1,0 +1,37 @@
+name = "adalabs_gnatgpr"
+description = "AdaLabs GNAT project file analysis library and command-line tool"
+version = "3.1.0"
+
+authors = ["David Sauvage - AdaLabs Ltd"]
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+licenses = "GPL-3.0-or-later"
+website = "https://gitlab.com/adalabs/gnatgpr"
+tags = ["gpr", "gnat", "project", "analysis"]
+
+project-files = ["gnatgpr.gpr", "gnatgpr-bin.gpr"]
+executables = ["gnatgpr"]
+
+[configuration]
+disabled = true
+
+[[depends-on]]
+gnatcoll = "^26.0.0"
+libgpr2 = "^26.0.0"
+libadalang = "^26.0.0"
+
+# On Windows, linking Libadalang and Langkit_Support as standalone libraries
+# corrupts the unwind tables, so an exception may stop the executable.
+[gpr-set-externals."case(os)".windows]
+LIBADALANG_STANDALONE = "no"
+LANGKIT_SUPPORT_STANDALONE = "no"
+
+[[actions]]
+type = "test"
+directory = "tests"
+command = ["alr", "run"]
+
+[origin]
+commit = "0d3c005038ceb322c2dc8dc0d1518e908bd7dcec"
+url = "git+https://gitlab.com/adalabs/gnatgpr"
+
