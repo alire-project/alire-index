@@ -1,0 +1,17 @@
+name = "q30_ahrs"
+description = "9-axis IMU orientation in integer math; magnetometer can't tilt"
+version = "0.1.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
+tags = ["spark", "ahrs", "imu", "embedded", "fixed-point"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/q30_ahrs-0.1.0.tgz"
+hashes = ["sha512:eb4f398fc71e7a13e5bf5c25944db59f493f5f857ed7cbbbd0dee9411419c6b5cf11681dfdbde8cae9b9fdfca1038246ae84f93220f97ecaf395aa427e02ec4a"]
