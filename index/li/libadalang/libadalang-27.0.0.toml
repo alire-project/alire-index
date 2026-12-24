@@ -1,0 +1,29 @@
+name = "libadalang"
+description = "Ada semantic analysis library"
+version = "27.0.0"
+
+authors = ["AdaCore"]
+maintainers = ["Pierre-Marie de Rodat <pmderodat@kawie.fr>", "chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["pmderodat", "Fabien-Chouteau", "AldanTanneo"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+website = "https://github.com/AdaCore/libadalang"
+tags = ["libadalang", "static-analysis"]
+
+[gpr-externals]
+LIBADALANG_BUILD_MODE = ["dev", "prod", "prof"]
+LIBADALANG_LIBRARY_TYPE = ["static", "relocatable", "static-pic"]
+
+[gpr-set-externals]
+LIBADALANG_BUILD_MODE = "prod"
+
+[[depends-on]]
+gnatcoll = "^27"
+gnatcoll_projects = "^27"
+gnatcoll_gmp = "^27"
+gnatcoll_iconv = "^27"
+libgpr2 = "^27"
+langkit_support = "^27"
+
+[origin]
+url = "https://github.com/AdaCore/libadalang/releases/download/v27.0.0/libadalang-27.0.0.tar.gz"
+hashes = ["sha512:8c14cfd054be6c49811772911c66845a7df21f24bfaf39b40a1fe992f13f440efa84ee692c864d0785ee28015aac08ec8ec2ecb69e1603ac4646dec1c7d5fb8d"]

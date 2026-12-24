@@ -1,0 +1,31 @@
+name = "lal_refactor"
+description = "Source code refactoring utilities for the Ada language"
+version = "27.0.0"
+
+authors = ["AdaCore"]
+maintainers = ["Fabien Chouteau <chouteau@adacore.com>", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = "https://github.com/AdaCore/lal-refactor"
+tags = ["refactoring", "ada", "tool"]
+
+project-files = ["gnat/lal_refactor_driver.gpr"]
+executables = ["lalrefactor"]
+
+[gpr-set-externals]
+LAL_REFACTOR_BUILD_MODE = "prod"
+
+[[forbids]]
+liblal_refactor = "*"
+
+[configuration]
+disabled = true
+
+[[depends-on]]
+libadalang_tools = "^27"
+vss_text = "^27"
+vss_extra = "^27"
+
+[origin]
+url="https://github.com/AdaCore/lal-refactor/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:3520d76e8f8bcc584630853c1f5bd9f6c0839e7440a34934fff9cc2193630d2b422d9864138dc158b02faa91093c402b211e5bb81ebf58442f6fdccc6443de80']
