@@ -1,11 +1,15 @@
 description = "The GNU Readline Library"
 name = "liblzma"
 licenses = "GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later"
-maintainers = ["chouteau@adacore.com"]
-maintainers-logins = ["Fabien-Chouteau"]
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
 
 [[external]]
 kind = "system"
 [external.origin."case(distribution)"]
 "debian|ubuntu" = ["liblzma-dev"]
-fedora = ["xz-devel"]
+"fedora|centos|rhel|suse" = ["xz-devel"]
+arch = ["xz"]
+homebrew = ["xz"]
+macports = ["lzma"]
+msys2 = ["mingw-w64-x86_64-xz"]
