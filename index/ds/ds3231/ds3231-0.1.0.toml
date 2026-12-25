@@ -1,0 +1,15 @@
+name = "ds3231"
+description = "SPARK-proved hardware-agnostic driver for the DS3231 real-time clock"
+version = "0.1.0"
+authors = ["Vitez Orban-Imreh"]
+maintainers = ["Vitez Orban-Imreh <ironwood421@gmail.com>"]
+maintainers-logins = ["0ncoming-Storm"]
+licenses = "MIT"
+website = "https://github.com/0ncoming-Storm/ds3231"
+tags = ["embedded", "rtc", "ds3231", "i2c", "spark"]
+project-files = ["ds3231.gpr"]
+
+[origin]
+commit = "b628b5875a2427c5a17bac29363bb401d8325a21"
+url = "git+https://github.com/0ncoming-Storm/ds3231.git"
+
