@@ -1,0 +1,15 @@
+name = "gfx_1bit"
+description = "SPARK-proved generic 1-bit graphics primitives"
+version = "0.1.0"
+authors = ["Vitez Orban-Imreh"]
+maintainers = ["Vitez Orban-Imreh <ironwood421@gmail.com>"]
+maintainers-logins = ["0ncoming-Storm"]
+licenses = "MIT"
+website = "https://github.com/0ncoming-Storm/gfx_1bit"
+tags = ["embedded", "graphics", "display", "oled", "spark"]
+project-files = ["gfx_1bit.gpr"]
+
+[origin]
+commit = "af96c517a21930715eda17751f57ecd880461306"
+url = "git+https://github.com/0ncoming-Storm/gfx_1bit.git"
+
