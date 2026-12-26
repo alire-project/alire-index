@@ -10,6 +10,6 @@ tags = ["embedded", "oled", "sh1107", "display", "spark"]
 project-files = ["sh1107.gpr"]
 
 [origin]
-commit = "4a1fbd97e0be5315b07cd5fc688bca32870852cd"
+commit = "71985c42ed9c1436a4bf95557d52f525f5336185"
 url = "git+https://github.com/0ncoming-Storm/sh1107_driver.git"
 
