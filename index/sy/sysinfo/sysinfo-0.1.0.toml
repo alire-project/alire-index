@@ -1,0 +1,30 @@
+name = "sysinfo"
+description = "Ada library for information about the runtime platform"
+version = "0.1.0"
+
+authors = ["Lionel Draghi"]
+maintainers = ["Lionel Draghi <lionel.draghi@free.fr>"]
+maintainers-logins = ["LionelDraghi"]
+licenses = "Apache-2.0"
+website = "https://github.com/LionelDraghi/sysinfo"
+tags = ["system", "information", "diagnostics", "portability"]
+
+[configuration]
+output_dir = "src/Alire_config"
+generate_C = false
+
+[build-profiles]
+sysinfo = "validation"
+
+[[actions]]
+type = "pre-build"
+command = ["sh", "tools/detect_target.sh"]
+
+[[actions]]
+type = "test"
+command = ["make", "check"]
+
+[origin]
+commit = "56df031acd167630b20a757603aee961bbaf25f0"
+url = "git+https://github.com/LionelDraghi/sysinfo.git"
+
