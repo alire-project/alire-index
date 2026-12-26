@@ -1,0 +1,37 @@
+name = "adalabs_gpr_explorer"
+description = "AdaLabs GPR project file explorer library and command-line tool"
+version = "3.1.0"
+
+authors = ["David Sauvage - AdaLabs Ltd"]
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+licenses = "GPL-3.0-or-later"
+website = "https://gitlab.com/adalabs/gpr_explorer"
+tags = ["gpr", "gnat", "project", "explorer"]
+
+project-files = ["gpr_explorer.gpr", "gpr_explorer-bin.gpr"]
+executables = ["gpr_explorer"]
+
+[configuration]
+disabled = true
+
+[[depends-on]]
+gnatcoll = "^26.0.0"
+libgpr2 = "^26.0.0"
+libadalang = "^26.0.0"
+
+# On Windows, linking Libadalang and Langkit_Support as standalone libraries
+# corrupts the unwind tables, so an exception may stop the executable.
+[gpr-set-externals."case(os)".windows]
+LIBADALANG_STANDALONE = "no"
+LANGKIT_SUPPORT_STANDALONE = "no"
+
+# [[actions]]
+# type = "test"
+# directory = "tests"
+# command = ["alr", "run"]
+
+[origin]
+commit = "dad2cc6934cb0700a0de58a3d2007fbb9eccf5e5"
+url = "git+https://gitlab.com/adalabs/gpr_explorer.git"
+
