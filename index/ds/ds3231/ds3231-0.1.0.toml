@@ -10,6 +10,6 @@ tags = ["embedded", "rtc", "ds3231", "i2c", "spark"]
 project-files = ["ds3231.gpr"]
 
 [origin]
-commit = "b628b5875a2427c5a17bac29363bb401d8325a21"
+commit = "368dba1d5f1e604d5c756dea77a364a1bd35e959"
 url = "git+https://github.com/0ncoming-Storm/ds3231.git"
 
