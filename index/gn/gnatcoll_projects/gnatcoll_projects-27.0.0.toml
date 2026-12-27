@@ -1,0 +1,28 @@
+name = "gnatcoll_projects"
+version = "27.0.0"
+description = "GNAT Components Collection - Projects"
+website = "https://github.com/adacore/gnatcoll-core"
+
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+project-files = ["projects/gnatcoll_projects.gpr"]
+tags = ["gnatcoll", "projects", "gpr"]
+
+[configuration]
+disabled = true
+
+# Those are defined and applied in the root crate `gnatcoll_minimal`, but they apply too to this crate.
+# [gpr-externals]
+# GNATCOLL_BUILD_MODE = ["DEBUG", "PROD"]
+# GNATCOLL_OS = ["windows", "unix", "osx"]
+# LIBRARY_TYPE = ["static", "relocatable", "static-pic"]
+
+[[depends-on]]
+gnat = ">=14"
+libgpr = "^27"
+gnatcoll = "~27.0.0"
+
+[origin]
+url="https://github.com/AdaCore/gnatcoll-core/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:64bc88f2d7331976e4f247e501a4bca22b8c5c28d31bcfe354f2bb2266ba407a0b4bb8ac344f10fa4397be2975d0388c0a1b03b7b86e4a373d9764813183b214']

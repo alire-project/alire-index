@@ -1,0 +1,17 @@
+name = "polyline_settle"
+description = "Polyline simplification: Douglas-Peucker plus vertex settling"
+version = "0.2.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
+tags = ["geometry", "gis", "polyline", "simplification", "gps"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/polyline_settle-0.2.0.tgz"
+hashes = ["sha512:370831684816526d98c5a25032f8acb3469d077b2670cc4fbb9f6ad8dab908e0b4551efd14c597625286b0102ab368217b4c5915918e5786f729d8f5e4433589"]

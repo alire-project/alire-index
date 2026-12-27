@@ -1,0 +1,18 @@
+name = "yamlscript"
+description = "YAMLScript language binding for Ada"
+version = "0.3.9"
+licenses = "MIT"
+authors = ["YAMLScript Contributors"]
+maintainers = ["YAMLScript Contributors <ingy@ingy.net>"]
+maintainers-logins = ["ingydotnet"]
+project-files = ["ada/yamlscript.gpr"]
+tags = ["yaml", "yamlscript", "loader"]
+website = "https://yamlscript.org"
+
+[[depends-on]]
+gnat = ">=16"
+
+[origin]
+commit = "f4373a90798c2119191b83576eeaa65a7bdf9ace"
+url = "git+https://github.com/yaml/yamlscript.git"
+

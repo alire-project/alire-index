@@ -1,0 +1,63 @@
+name = "light_nrf52833"
+description = "light runtime for the NRF52833 SoC"
+version = "16.1.0"
+
+long-description = """
+## Usage
+
+First edit your `alire.toml` file and add the following elements:
+ - Add `light_nrf52833` in the dependency list:
+   ```toml
+   [[depends-on]]
+   light_nrf52833 = "*"
+   ```
+
+Then edit your project file to add the following elements:
+ - "with" the run-time project file. With this, gprbuild will compile the run-time before your application
+   ```ada
+   with "runtime_build.gpr";
+   ```
+ - Specify the `Target` and `Runtime` attributes:
+   ```ada
+      for Target use Runtime_Build'Target;
+      for Runtime ("Ada") use Runtime_Build'Runtime ("Ada");
+   ```
+"""
+
+authors = ["AdaCore", "Daniel King"]
+maintainers = ["Daniel King <damaki.gh@gmail.com>"]
+maintainers-logins = ["damaki"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+tags = ["embedded", "runtime"]
+website = "https://github.com/damaki/community-bb-runtimes"
+
+project-files = ['runtime_build.gpr']
+
+[configuration]
+generate_gpr = false
+generate_c = false
+output_dir = "gnat_user"
+
+[configuration.variables]
+Time_Base = { type = "Enum", values = ["RTC0", "RTC1", "RTC2"], default = "RTC2" }
+LFCLK_Src = { type = "Enum", values = ["Xtal", "RC", "Synth"], default = "Xtal" }
+Use_SWO_Trace = { type = "Boolean", default = true }
+Use_Reset_Pin = { type = "Boolean", default = true }
+
+Interrupt_Stack_Size = { type = "Integer", first = 1, default = 1024 }
+
+Text_IO = { type = "Enum", values = ["None", "Semihosting", "Segger_RTT"], default = "Semihosting" }
+Text_IO_RTT_Out_Buffer_Length = { type = "Integer", first = 2, default = 1024 }
+Text_IO_RTT_In_Buffer_Length = { type = "Integer", first = 2, default = 32 }
+Text_IO_RTT_Mode = { type = "Enum", values = [ "No_Block_Trim", "Block_When_Full" ], default = "No_Block_Trim" }
+
+[[depends-on]]
+gnat_arm_elf = "^16"
+
+[origin]
+hashes = [
+"sha256:b2e52ebff94097a7c9b31e83d216ceb250c85bc0814eb5d41630e6ac981fc98c",
+"sha512:37569d723f89503bb0c4a7c55e8c31b65511d2352b16c2200007f1f7be1acdd08b69def86588c4325b2064e49b8d779bb4eecd4566bd07dfd4b607fdcb4973ed",
+]
+url = "https://github.com/damaki/community-bb-runtimes/releases/download/v16.1.0/light-nrf52833-16.1.0.tar.gz"
+

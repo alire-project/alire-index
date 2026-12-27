@@ -1,8 +1,8 @@
 description = "The GNU Multiple Precision Arithmetic Library"
 name = "libgmp"
 licenses = "LGPL-3.0-only"
-maintainers = ["derodat@adacore.com", "chouteau@adacore.com"]
-maintainers-logins = ["pmderodat", "Fabien-Chouteau"]
+maintainers = ["derodat@adacore.com", "chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["pmderodat", "Fabien-Chouteau", "AldanTanneo"]
 
 [[external]]
 kind = "system"
@@ -11,7 +11,7 @@ kind = "system"
 arch = ["gmp"]
 msys2 = ["mingw-w64-x86_64-gmp"]
 "homebrew|macports" = ["gmp"]
-"fedora|rhel|suse" = ["gmp-devel"]
+"fedora|rhel|suse|centos" = ["gmp-devel"]
 gentoo = ["dev-libs/gmp"]
 
 [[external]]

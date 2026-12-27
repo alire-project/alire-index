@@ -1,0 +1,17 @@
+name = "lookahead_dither"
+description = "Audio bit-depth reduction: TPDF dither, noise shaping, look-ahead"
+version = "0.1.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
+tags = ["audio", "dsp", "dither", "quantization", "sound"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/lookahead_dither-0.1.0.tgz"
+hashes = ["sha512:3b4c7a968d5686a0a7eea2ae70ae8c985c139d0df37c823c6b552c0330c75377e285dc9ce2974840e6fee249f8d9a769f5c8068556bfe38b8db752dbcf048372"]

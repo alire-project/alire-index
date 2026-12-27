@@ -1,0 +1,31 @@
+name = "markdown"
+description = "Markdown parser"
+version = "27.0.0"
+tags = ["markdown", "gfm", "commonmark"]
+website = "https://github.com/AdaCore/markdown"
+
+authors = ["AdaCore"]
+maintainers = ["Max Reznik <reznik@adacore.com>", "chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["reznikmm", "Fabien-Chouteau", "AldanTanneo"]
+licenses = "Apache-2.0"
+
+project-files = ["gnat/markdown.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[gpr-externals]
+MARKDOWN_LIBRARY_TYPE = ["relocatable", "static", "static-pic"]
+MARKDOWN_BUILD_MODE = ["dev", "prod", "coverage"]
+
+[build-switches]
+"*".ada_version = "Ada2022"
+
+[[depends-on]]
+vss_text = "^27"
+vss_extra = "^27"
+
+[origin]
+url="https://github.com/AdaCore/markdown/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:ea0c237c2af6319bde042af8d4038e577a5eac0cd1d93f83407716b35967937c9235dcb86fe55968c5106849a76b70eded19524f509013f561075f38609734bd']

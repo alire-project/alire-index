@@ -1,0 +1,17 @@
+name = "q_elementary"
+description = "Q16.16 sin, cos, atan2, sqrt, log2, exp2, power; SPARK, FPU-free"
+version = "0.1.0"
+
+authors = ["Lilambd"]
+maintainers = ["Lilambd <hello@lilambd.com>"]
+maintainers-logins = ["Veniwol-Li-Lambd"]
+licenses = "MIT"
+website = "https://huggingface.co/datasets/Lilambd/ada-crates"
+tags = ["spark", "fixed-point", "math", "embedded", "trigonometry"]
+
+[[depends-on]]
+gnat = ">=13"
+
+[origin]
+url = "https://huggingface.co/datasets/Lilambd/ada-crates/resolve/main/q_elementary-0.1.0.tgz"
+hashes = ["sha512:f0c05e060b594c2c1ace3621593e52487c380fa9c0a578e05f9ba4d1bef32d4da461ecf42fc6047c291da0aa8b904d4baed6a1f5e90a76ed2fb945f8782fe556"]

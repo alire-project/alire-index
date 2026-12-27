@@ -1,0 +1,27 @@
+name = "rabbitmq"
+description = "Ada bindings for the librabbitmq C client library"
+version = "0.3.0"
+
+authors = ["Jochen Lillich"]
+maintainers = ["Jochen Lillich <hello@geewiz.dev>"]
+maintainers-logins = ["geewiz"]
+licenses = "MIT"
+website = "https://github.com/geewiz/rabbitmq_ada"
+tags = ["rabbitmq", "amqp", "message", "queue"]
+
+[[depends-on]]
+librabbitmq = "*"
+
+[available.'case(distribution)']
+'debian|ubuntu' = true
+'fedora|suse|centos|rhel' = true
+'arch' = true
+'homebrew' = true
+'macports' = true
+'msys2' = true
+'...' = false
+
+[origin]
+commit = "c6c0ffa9db84da4200df08745deb548af8470b4d"
+url = "git+https://github.com/geewiz/rabbitmq_ada.git"
+

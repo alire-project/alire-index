@@ -1,0 +1,34 @@
+name = "gnatcoll_iconv"
+version = "27.0.0"
+description = "GNAT Components Collection - iconv binding"
+website = "https://github.com/adacore/gnatcoll-bindings"
+authors = ["AdaCore"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+project-files = ["iconv/gnatcoll_iconv.gpr"]
+tags = ["gnatcoll", "bindings", "iconv", "i18n"]
+
+[configuration]
+disabled = true
+
+[gpr-externals]
+GNATCOLL_BUILD_MODE = ["DEBUG", "PROD"]
+LIBRARY_TYPE = ["static", "relocatable", "static-pic"]
+
+# GNATCOLL_ICONV_OPT should be empty on linux but gprbuild consider empty
+# environement variable as not being set. So we use a harmless linker option to
+# have a non-empty GNATCOLL_ICONV_OPT.
+[gpr-set-externals."case(os)".linux]
+GNATCOLL_ICONV_OPT = "-v"
+
+[[depends-on]]
+gnatcoll = "~27.0.0"
+[depends-on."case(os)".windows]
+libiconv = "*"
+[depends-on."case(distribution)".macports]
+libiconv = "*"
+
+[origin]
+url="https://github.com/AdaCore/gnatcoll-bindings/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:052c85a34f18b0a19bbc55cc009559c3f7bf8710a816e8ebc56838aff7f1d27c6aeb9633bb471ed382c07a8a5008eab8cadd6ae655d7b0a89cf65208e36029e7']

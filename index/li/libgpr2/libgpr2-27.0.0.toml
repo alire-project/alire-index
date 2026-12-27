@@ -1,0 +1,43 @@
+name = "libgpr2"
+version = "27.0.0"
+description = "Parser for GPR Project File"
+authors = ["AdaCore"]
+licenses = "Apache-2.0 WITH LLVM-exception"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+website = "https://github.com/AdaCore/gpr"
+project-files = ["gpr2.gpr"]
+
+[configuration]
+disabled = true
+
+[gpr-externals]
+GPR2_BUILD = ["debug", "release", "release_checks", "gnatcov"]
+GPR2_OS = ["Windows_NT", "UNIX"]
+LIBRARY_TYPE = ["static", "relocatable", "static-pic"]
+
+[gpr-set-externals]
+GPR2_BUILD = "release"
+
+[gpr-set-externals."case(os)".windows]
+GPR2_OS = "Windows_NT" # UNIX by default
+
+[[depends-on]]
+xmlada = "^27"
+gnatcoll = "^27"
+gnatcoll_iconv = "^27"
+gnatcoll_gmp = "^27"
+gprconfig_kb = "^27"
+make = "*"
+
+[environment]
+GPR2KBDIR.set = "$$GPRCONFIG_KB_ALIRE_PREFIX//db"
+
+[[actions]]
+type = "post-fetch"
+# this action collects the db from the gprconfig_kb crate
+command = ["make", ".build/kb/collect_kb", ".build/kb/gpr2-kb-embedded.ads", ".build/kb/gpr2-kb-embedded.adb"]
+
+[origin]
+url="https://github.com/AdaCore/gpr/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:b153e4bdca8e8f0ba7c381f5489ea249e0150569a7fb7877be17fdd99f4fd6649bb0d68a27fb735699754bc339149fc235c670b5eefcbdfa3aacb618bc5519f7']
