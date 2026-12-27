@@ -1,0 +1,15 @@
+name = "libnghttp2"
+description = "HTTP/2 C library"
+website = "https://nghttp2.org"
+licenses = "MIT"
+tags = ["http2", "http", "network"]
+
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+
+[[external]]
+kind = "system"
+[external.origin."case(distribution)"]
+"debian|ubuntu" = ["libnghttp2-dev"]
+"fedora"        = ["libnghttp2-devel"]
+"arch"          = ["libnghttp2"]
