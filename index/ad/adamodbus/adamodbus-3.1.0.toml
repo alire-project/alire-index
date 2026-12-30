@@ -1,0 +1,31 @@
+name = "adamodbus"
+description = "SPARK-verified Ada 2022 Modbus library with SunSpec support and C API"
+version = "3.1.0"
+licenses = "MIT"
+authors = ["Florian Fischer <florian.j.a.fischer@icloud.com>"]
+maintainers = ["Florian Fischer <florian.j.a.fischer@icloud.com>"]
+maintainers-logins = ["flottokarotto"]
+website = "https://github.com/flottokarotto/AdaModbus"
+
+tags = ["modbus", "embedded", "protocol", "serial", "tcp", "spark", "industrial", "sunspec", "energy", "solar"]
+
+# For TLS support, use the separate adamodbus_tls crate
+# For development: alr with gnatprove
+
+[gpr-externals]
+ADAMODBUS_BUILD_MODE = ["debug", "release"]
+
+[[depends-on]]
+gnat = ">=12"
+
+[[depends-on]]
+aunit = "^26.0.0"
+
+# For SPARK verification: alr with gnatprove
+
+[origin]
+hashes = [
+"sha256:fe99eb85ca38d1fce4f8971f047be724229ad08ed11e3beb3d5fd10c0feb1817",
+"sha512:7017d692b038428f6ffbf7abf47afa102fc85f57d84c5b8aca450f61b2ca940a601979d2919031d991c91bc5f920c9774eb3d4c8e13a0916e521e6deacac0eca",
+]
+url = "https://github.com/flottokarotto/AdaModbus/archive/refs/tags/v3.1.0.tar.gz"
