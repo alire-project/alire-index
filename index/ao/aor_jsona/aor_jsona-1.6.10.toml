@@ -1,0 +1,99 @@
+name = "aor_jsona"
+description = "Typed extraction from JSON payloads via path-based, indexed navigation"
+version = "1.6.10"
+
+authors = ["David Sauvage - AdaLabs Ltd"]
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+website = "https://gitlab.com/adalabs/aor_jsona"
+tags = ["json","aor"]
+
+project-files=["aor_jsona.gpr"]
+
+long-description = """
+# aor_jsona
+
+![AOR_JSONA](https://gitlab.com/adalabs/aor_jsona/-/raw/main/documentations/logo-aor_jsona.png)
+
+[![View the Alire Crate](https://img.shields.io/endpoint?url=https://alire.ada.dev/badges/aor_jsona.json)](https://alire.ada.dev/crates/aor_jsona)
+
+## About
+
+Jsona is a small Ada on Rails component that enables typed extraction from JSON payloads via path-based, indexed navigation.
+
+## Getting started
+
+Given the payload below returned by a call to a web service
+
+```json
+{
+ "jsonrpc":"2.0",
+ "result":{
+           "context":{
+                      "slot":228298
+                     },
+           "value":{
+                    "data":[
+                            "3MVa7Z",
+                            "base58"
+                           ],
+                     "rez":{
+                            "err":null
+                           },
+                     "executable":false,
+                     "lamports":918720,
+                     "owner":"2Lf3bKMvPRtCgoLCxhMJ4HgNpFEqws8wZFkUsQyyg28S",
+                     "rentEpoch":0
+                   }
+          },
+  "id":10,
+  "f":3.14579884
+ }
+```
+
+When the Jsona payload is set from the HTTP response body above
+
+```ada
+   declare
+      Response : AWS.Response.Data;
+      Payload  : Jsona.Resolution.Jsona_Type;
+   begin
+      Response := AWS.Client.Get (...);
+      Payload.Set (Response);
+   end;
+```
+
+Then the assertions below would be satisfied
+
+```ada
+   Assert (Payload.Length ("result.value.data") = 2, "");
+   Assert (Payload.As_String ("result.value.data(1)") = "3MVa7Z", "");
+   Assert (Payload.As_String ("result.value.data(2)") = "base58", "");
+   Assert (Payload.As_Boolean ("result.value.executable") = False, "");
+   Assert (Payload.As_Long_Integer ("result.value.lamports") = 918_720, "");
+   Assert (Payload.As_Long_Integer ("result.context.slot") = 228_298, "");
+   Assert (Payload.As_Long_Integer ("id") = 10, "");
+   Assert (Payload.As_Float ("f") = 3.14579884, "");
+ ```
+ """
+
+[configuration]
+generate_ada = false
+generate_gpr = true
+generate_c = false
+
+[[depends-on]]
+gnatcoll = "^25.0.0"
+aws = "^25.2.0"
+gnat = ">=13 & <16"
+
+[[actions]]
+type = "test"
+directory = "tests"
+command = ["alr", "run"]
+
+[origin]
+commit = "72505db2622a400d4f909456b18e3d56bf433135"
+url = "git+https://gitlab.com/adalabs/aor_jsona.git"
+
