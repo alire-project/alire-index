@@ -1,0 +1,25 @@
+name = "gnatcoll_readline"
+version = "27.0.0"
+description = "GNAT Components Collection - readline binding"
+website = "https://github.com/adacore/gnatcoll-bindings"
+authors = ["AdaCore"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+project-files = ["readline/gnatcoll_readline.gpr"]
+tags = ["gnatcoll", "bindings", "readline", "cli"]
+
+[configuration]
+disabled = true
+
+# [gpr-externals]
+# GNATCOLL_BUILD_MODE = ["DEBUG", "PROD"]
+# LIBRARY_TYPE = ["static", "relocatable", "static-pic"]
+
+[[depends-on]]
+gnatcoll_minimal = "~27.0.0"
+libreadline = "*"
+
+[origin]
+url="https://github.com/AdaCore/gnatcoll-bindings/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:052c85a34f18b0a19bbc55cc009559c3f7bf8710a816e8ebc56838aff7f1d27c6aeb9633bb471ed382c07a8a5008eab8cadd6ae655d7b0a89cf65208e36029e7']

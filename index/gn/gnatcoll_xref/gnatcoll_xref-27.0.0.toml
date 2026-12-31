@@ -1,0 +1,28 @@
+name = "gnatcoll_xref"
+version = "27.0.0"
+description = "GNAT Components Collection - xref"
+website = "https://github.com/adacore/gnatcoll-db"
+authors = ["AdaCore"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+maintainers = ["chouteau@adacore.com", "sagaert@adacore.com"]
+maintainers-logins = ["Fabien-Chouteau", "AldanTanneo"]
+project-files = ["xref/gnatcoll_xref.gpr"]
+tags = ["gnatcoll", "database", "xref", "ali"]
+
+[configuration]
+disabled = true
+
+# [gpr-externals]
+# GNATCOLL_BUILD_MODE = ["DEBUG", "PROD"]
+# LIBRARY_TYPE = ["static", "relocatable", "static-pic"]
+
+[[depends-on]]
+gnatcoll = "~27.0.0"
+gnatcoll_projects = "~27.0.0"
+gnatcoll_iconv = "~27.0.0"
+gnatcoll_sql = "~27.0.0"
+gnatcoll_sqlite = "~27.0.0"
+
+[origin]
+url="https://github.com/AdaCore/gnatcoll-db/archive/refs/heads/release/27.0.tar.gz"
+hashes=['sha512:86a7dd3c939f79e958bbcd15f0fa6d5a30a97fd0d7bade83d3741b172c88c3093a26e89d64e8bfc3b306a49b9c6175cfd7cb2b9d1f5ffdc292189853bc45283f']
