@@ -29,7 +29,6 @@ ADAFLAGS = "-gnaty-d"     # Don't check line terminators
 PRJ_TARGET = "Windows_NT"
 TGT_DIR = "../build"
 TARGET = "build"
-[gpr-set-externals."case(os)".windows]
 
 [gpr-set-externals."case(os)".macos]
 PRJ_TARGET = "Darwin"
