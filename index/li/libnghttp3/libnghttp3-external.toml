@@ -1,0 +1,15 @@
+name = "libnghttp3"
+description = "HTTP/3 C library, with QPACK"
+website = "https://github.com/ngtcp2/nghttp3"
+licenses = "MIT"
+tags = ["http3", "qpack", "http", "network"]
+
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+
+[[external]]
+kind = "system"
+[external.origin."case(distribution)"]
+"debian|ubuntu" = ["libnghttp3-dev"]
+"fedora"        = ["libnghttp3-devel"]
+"arch"          = ["libnghttp3"]

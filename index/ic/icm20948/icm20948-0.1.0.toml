@@ -1,0 +1,17 @@
+name = "icm20948"
+description = "HW-agnostic Ada/SPARK driver for the TDK InvenSense ICM-20948 9-DoF IMU"
+version = "0.1.0"
+
+authors = ["Guillermo Alberto Perez Guillen"]
+maintainers = ["Guillermo Alberto Perez Guillen <guillengap@gmail.com>"]
+maintainers-logins = ["guillengap"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = "https://github.com/guillengap/icm20948"
+tags = ["embedded", "imu", "icm20948", "spark", "driver", "no-std"]
+
+[origin]
+hashes = [
+"sha256:9ae4ba4a77f46793bc4a731a6e5cd99e615570fc6872ffd8cca46ad712a5183a",
+"sha512:7fb2dc3387471dd503e09b459fced88afedb01b049e7239696cff5737313b53157eb34d693a8f1af3befc4ed535bbb45d46fb04e3593f93b8a02264f9748a8ee",
+]
+url = "https://github.com/guillengap/icm20948/archive/refs/tags/v0.1.1.tar.gz"

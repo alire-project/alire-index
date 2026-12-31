@@ -1,0 +1,36 @@
+name = "amv"
+description = "Machine vision library in Ada with proved SPARK kernels and a C API"
+version = "0.2.2"
+long-description = """
+AdaMachineVision (AMV) is a machine vision library written in Ada 2022. It has
+images with coordinate space trees, shapes and regions, and vision tools: blob
+analysis, calipers, line and circle finding, measuring and fitting, image
+processing, correlation search, geometric pattern location, a code reader
+(linear barcodes, Data Matrix, QR Code), fixtures and calibration.
+
+The logic is written in SPARK and proved free of run-time errors, and the same
+kernels are the C API (include/amv.h). AMV uses no other library.
+
+The crate builds the library only. The repository also has examples, a GigE
+Vision camera adapter and a no-code flow editor, which are built apart from it.
+
+AMV is free for noncommercial use, under the PolyForm Noncommercial License
+1.0.0. Commercial use needs a paid commercial licence: see LICENSING.md.
+"""
+authors = ["Go Komura"]
+maintainers = ["Go Komura <contact@comcomponent.com>"]
+maintainers-logins = ["gomurin0428"]
+licenses = "PolyForm-Noncommercial-1.0.0 OR custom-commercial"
+website = "https://comcomponent.com/products/ada-machine-vision/"
+tags = ["vision", "image", "imageprocessing", "machinevision", "blob", "caliper", "barcode", "qrcode", "spark"]
+project-files = ["amv.gpr"]
+
+[[depends-on]]
+gnat = ">=16"
+
+[configuration]
+disabled = true
+
+[origin]
+commit = "61290a36521a7aa9b754e88cf52ebdd242483a92"
+url = "git+https://github.com/gomurin0428/AdaMachineVision.git"
