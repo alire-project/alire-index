@@ -1,0 +1,15 @@
+name = "libngtcp2"
+description = "QUIC protocol C library"
+website = "https://github.com/ngtcp2/ngtcp2"
+licenses = "MIT"
+tags = ["quic", "http3", "network"]
+
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+
+[[external]]
+kind = "system"
+[external.origin."case(distribution)"]
+"debian|ubuntu" = ["libngtcp2-dev"]
+"fedora"        = ["ngtcp2-devel"]
+"arch"          = ["libngtcp2"]

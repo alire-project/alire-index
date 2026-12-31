@@ -1,0 +1,16 @@
+description = "Perl Compatible Regular Expressions library, version 2 (PCRE2)"
+name = "libpcre2"
+website = "https://github.com/PCRE2Project/pcre2"
+
+maintainers = ["Rod Kay <rodakay5@gmail.com>"]
+maintainers-logins = ["charlie5"]
+
+[[external]]
+kind = "system"
+[external.origin."case(distribution)"]
+arch = ["pcre2"]
+"centos|fedora|rhel|suse" = ["pcre2-devel"]
+"debian|ubuntu" = ["libpcre2-dev"]
+gentoo = ["dev-libs/libpcre2"]
+"homebrew|macports" = ["pcre2"]
+msys2 = ["mingw-w64-x86_64-pcre2"]
