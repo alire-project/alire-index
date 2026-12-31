@@ -1,0 +1,15 @@
+name = "libllhttp"
+description = "HTTP/1.1 parser C library"
+website = "https://github.com/nodejs/llhttp"
+licenses = "MIT"
+tags = ["http", "parser", "network"]
+
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+
+[[external]]
+kind = "system"
+[external.origin."case(distribution)"]
+"debian|ubuntu" = ["libllhttp-dev"]
+"fedora"        = ["llhttp-devel"]
+"arch"          = ["llhttp"]

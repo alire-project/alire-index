@@ -1,0 +1,42 @@
+name = "adalabs_awsi"
+description = "Web server and client with the AWS API, HTTP/1.1, HTTP/2 and HTTP/3"
+version = "0.1.0"
+
+authors = ["David Sauvage - AdaLabs Ltd"]
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+website = "https://gitlab.com/adalabs/awsi"
+tags = ["aws", "web", "server", "client", "http", "http2", "http3", "quic", "https", "websocket", "soap", "smtp"]
+
+# The project file is named aws.gpr, so that applications keep: with "aws";
+project-files = ["gnat/aws.gpr"]
+
+[configuration]
+disabled = true
+
+[available.'case(os)']
+linux = true
+'...' = false
+
+[[depends-on]]
+gnat = ">=14 & <16"
+templates_parser = ">=25.0.0 & <28.0.0"
+xmlada = ">=25.0.0 & <28.0.0"
+openssl = ">=3.5.0"
+libngtcp2 = "^1.11.0"
+libnghttp3 = "^1.8.0"
+libnghttp2 = "^1.0.0"
+libllhttp = "^9.2.1"
+zlib = "^1.2.0"
+
+# Same units (AWS.*, SOAP.*, ZLib): they cannot be in
+# the same application.
+[[forbids]]
+aws = "*"
+zlib_ada = "*"
+
+[origin]
+commit = "d60c4f6fec77649955e3a7d6f8f3e855e53bb3b2"
+url = "git+https://gitlab.com/adalabs/awsi.git"
+
