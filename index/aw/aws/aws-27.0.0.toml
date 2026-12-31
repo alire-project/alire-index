@@ -25,7 +25,6 @@ TGT_DIR = "../build"
 TARGET = "build"
 
 [gpr-set-externals."case(os)".windows]
-ADAFLAGS = "-gnaty-d"     # Don't check line terminators
 PRJ_TARGET = "Windows_NT"
 TGT_DIR = "../build"
 TARGET = "build"
@@ -34,6 +33,14 @@ TARGET = "build"
 PRJ_TARGET = "Darwin"
 TGT_DIR = "../build"
 TARGET = "build"
+
+# Git checkouts have DOS line terminators on Windows, which AWS takes as
+# errors (-gnatyd). ADAFLAGS can't disable this check, as gprbuild 26 for
+# Windows ignores the environment in External_As_List. So remove the flag
+# here until something is done about it upstream.
+[[actions]]
+type = "post-fetch"
+command = ["sh", "-c", "sed -i.bak s/-gnaty3abBcd/-gnaty3abBc/ shared.gpr"]
 
 # Since the AWS project doesn't build alone with just gprbuild we build and
 # install with the Makefile from post-fetch actions.
