@@ -1,0 +1,24 @@
+name = "adalabs_adadesigner"
+description = "text-to-model transformation for software cartography and re-factoring"
+version = "2.0.1"
+
+authors = ["David Sauvage - AdaLabs Ltd"]
+maintainers = ["David Sauvage - AdaLabs Ltd <david.sauvage@adalabs.com>"]
+maintainers-logins = ["dsauvage"]
+licenses = "GPL-3.0-or-later"
+website = "https://gitlab.com/adalabs/adadesigner"
+tags = ["gpr", "gnat", "project", "refactoring","cartography", "adadesigner"]
+
+project-files = ["adadesigner.gpr"]
+executables = ["adadesigner"]
+
+[configuration]
+disabled = true
+
+[[depends-on]]
+adalabs_gpr_explorer = "^3.1.0"
+
+[origin]
+commit = "57d9102b91a5f978848569f751a5a6e480d170e2"
+url = "git+https://gitlab.com/adalabs/adadesigner.git"
+
