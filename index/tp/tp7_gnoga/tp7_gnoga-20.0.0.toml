@@ -1,0 +1,26 @@
+name = "tp7_gnoga"
+description = "Turbo Pascal 7 units in Ada"
+version = "20.0.0"
+tags = ["tp7", "gnoga", "p2ada"]
+
+authors = ["Pascal Pignard"]
+maintainers = ["Pascal Pignard <blady.net@orange.fr>"]
+maintainers-logins = ["Blady-Com"]
+website = "https://github.com/Blady-Com/tp7ada-gnoga"
+
+licenses = "CECILL-C"
+
+project-files = ["lib_tp7ada_gnoga.gpr"]
+
+# Avoid error: value not in range of type "Standard.Long_Long_Float" for AARCH64
+available."case(os)".MacOS."case(host-arch)".AARCH64 = false
+available."case(distribution)".ubuntu."case(host-arch)".AARCH64 = false
+
+[[depends-on]]
+gnoga = "^2.2.3"
+uxstrings = ">=0.9.4"
+
+[origin]
+commit = "b8442f47d71cc05f4d6adf15802da50c62235d87"
+url = "git+https://github.com/Blady-Com/tp7ada-gnoga.git"
+
