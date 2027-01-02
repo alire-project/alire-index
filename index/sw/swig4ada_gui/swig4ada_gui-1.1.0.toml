@@ -1,0 +1,62 @@
+name        = "swig4ada_gui"
+description = "A GUI to draft, edit and check the interface files of swig4ada."
+version     = "1.1.0"
+
+authors            = ["Rod Kay"]
+maintainers        = ["Rod Kay <rodakay5@gmail.com>"]
+maintainers-logins = ["charlie5"]
+
+licenses = "MIT"
+website  = "https://github.com/charlie5/swig4ada-gui"
+tags     = ["binding", "swig", "gui", "gtk", "editor"]
+
+long-description = """
+An editor of the interface files ('.i') of swig4ada, a fork of SWIG 4.5.1 whose module '-ada' generates Ada
+bindings to libraries of C and of C++. It drafts an interface file from the headers of a library, or of a package
+of pkg-config, runs swig4ada on it, compiles the binding which it writes and links it with the library, and makes
+the fixes of the messages which can not be wrong, round after round, until the binding builds. It then writes a
+project which builds the binding, for a program to 'with'.
+
+   $ alr run [-- foo.i]
+
+The window is of GtkAda (GTK 3). The GUI runs, as it needs them, the 'swig4ada' of the PATH (not upstream SWIG,
+which has no '-ada'), gcc, g++, gprbuild and pkg-config, and the pretty printers of the system where it has them
+('gnatpp', 'clang-format'). It asks once for the folder of swig4ada's support packages, which every binding needs;
+but run by 'alr exec' within a crate which depends on the crate 'swig4ada_support', it takes that crate's, and the
+project which it writes of a binding 'with's that crate's project.
+
+It is written against swig4ada 1.1.0. With swig4ada 1.0.0 it offers no '%warnfilter' of a class, which that
+release does not heed.
+
+'documents/users_guide.md' is the guide to the window. The tests are not of the crate: they need Ahven, which the
+index has not, and are built with gprbuild ('applet/test/suite').
+
+The crate is for Linux, as the GUI reads the folders of its headers and libraries as Linux has them.
+"""
+
+project-files = ["applet/launcher/launcher.gpr"]
+executables   = ["swig4ada_gui"]
+
+[configuration]
+disabled = true     # The projects read nothing of Alire's configuration.
+
+[gpr-externals]
+Lace_Build_Mode        = ["debug", "fast", "profile", "small"]     # "debug" is the default.
+Swig4ada_GUI_Toolchain = ["system", "alire"]
+
+[gpr-set-externals]
+Swig4ada_GUI_Toolchain = "alire"     # Keeps the objects of Alire's GNAT apart from those of the system's.
+
+[available.'case(os)']
+linux = true     # The folders of headers and of libraries are read as Linux has them.
+'...' = false
+
+[[depends-on]]
+gnat   = "^15"     # GtkAda 26 does not compile with GNAT 16 ('gtkada-canvas_view.ads'); GtkAda 27 does with both.
+gtkada = ">=26"
+# Not 'swig4ada' nor 'swig4ada_support', which the GUI does not with: it runs the swig4ada of the PATH.
+
+[origin]
+commit = "8d9d447d64adfa83cd4646c940f9bae6c468e1c6"
+url = "git+https://github.com/charlie5/swig4ada-gui.git"
+
