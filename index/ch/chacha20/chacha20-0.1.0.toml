@@ -4,7 +4,7 @@ version = "0.1.0"
 
 authors = ["Mateus de Lima Oliveira"]
 maintainers = ["Mateus de Lima Oliveira <mateus@ativarsoft.com>"]
-maintainers-logins = ["m4t3uz"]
+maintainers-logins = ["mosteo"]
 licenses = "MIT"
 website = "https://ativarsoft.com"
 tags = ["chacha20", "security", "cryptography"]
