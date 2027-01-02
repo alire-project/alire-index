@@ -1,0 +1,67 @@
+name = "smb"
+description = "Pure Ada SMB 3.1.1/2.1 client library with a SPARK-proved protocol core"
+version = "0.7.0"
+long-description = """
+AdaSMB is a synchronous SMB client library written in Ada. It speaks SMB
+3.1.1 (dialect 0x0311) by default and SMB 2.1 (0x0210) only when the caller
+allows it. It logs on with NTLMv2 or, with a user name and a password of an
+Active Directory domain, with Kerberos (AES only). It supports file
+open/read/write/close, a file's information (size, attributes, times),
+setting a file's size, directory listing with each entry's size,
+attributes and times, mkdir, delete and rename, on up to 64 shares per
+connection. Several READs or WRITEs can be on their way at once. With servers
+that support multi-credit requests (SMB2_GLOBAL_CAP_LARGE_MTU), each of them
+can carry up to 960 KiB.
+
+SMB 3.1.1 sessions are protected by the SHA-512 preauth integrity hash and
+signed with AES-128-CMAC under SP 800-108 derived keys; AES-128-GMAC is
+offered too only when the caller allows it. When the server
+negotiates a cipher, every request after authentication is encrypted instead,
+with AES-128-GCM, AES-128-CCM, AES-256-GCM or AES-256-CCM, and only encrypted
+responses are accepted; a Require_Encryption option refuses servers without
+a cipher. SMB 2.1 sessions are signed with HMAC-SHA256. CI tests the library
+against Samba, also as a domain controller that refuses NTLM, and against
+Windows Server 2025's SMB server, and through a proxy that alters Samba's
+responses, signing or encrypting them again with the session's keys.
+
+It uses only the regular GNAT runtime (GNAT.Sockets, Ada.Streams) and links no
+C SMB, Kerberos or crypto library. Hashes, HMAC, AES, CMAC, CCM, GCM, GMAC, the
+key derivation, NTLM, Kerberos and signing are implemented in Ada. The default
+entropy source is /dev/urandom on Unix and BCryptGenRandom on Windows.
+
+The protocol core (crypto, UTF-8/UTF-16 conversion, NTLMv2, Kerberos, SPNEGO,
+SMB header and body parsing/building, negotiate contexts, the transform
+header, framing, transfer progress, session, key and handle state) is in SPARK
+and proved free of run-time errors together with its stated contracts. Its SMB
+request builders, UTF-8/UTF-16 conversion and SMB's and NTLM's hash functions
+are also proved against specifications transcribed from the standards.
+Sockets, OS entropy and clock, allocation and the public facade remain
+trusted. This is not a proof of cryptographic strength or of full SMB
+conformance.
+
+Not supported: SMB1, SMB 3.0 and 3.0.2, compression, compound requests,
+multichannel, guest/anonymous fallback, DFS, the listing of a server's shares,
+and several tasks on one connection at the same time. The project is
+experimental.
+"""
+authors = ["Go Komura"]
+maintainers = ["Go Komura <contact@comcomponent.com>"]
+maintainers-logins = ["gomurin0428"]
+licenses = "MIT OR Apache-2.0"
+website = "https://comcomponent.com/en/blog/adasmb-pure-ada-spark-smb3-client/"
+tags = ["smb", "smb2", "smb3", "ntlm", "kerberos", "network", "client", "spark"]
+project-files = ["smb.gpr"]
+
+[[depends-on]]
+gnat = ">=14"
+
+[gpr-set-externals."case(os)"]
+windows = { ADASMB_OS = "Windows_NT" }
+"..." = { ADASMB_OS = "Unix" }
+
+[configuration]
+disabled = true
+
+[origin]
+commit = "b8ae3dbb0171c367025b1968082fa2326ad163a8"
+url = "git+https://github.com/gomurin0428/AdaSMB.git"
