@@ -4,7 +4,7 @@ version = "0.1.0"
 
 authors = ["Miko Elbrecht"]
 maintainers = ["Miko Elbrecht <tcgytsc@gmail.com>"]
-maintainers-logins = ["ATPStorages"]
+maintainers-logins = ["mosteo"]
 licenses = "GPL-3.0-or-later"
 website = "https://github.com/ATPStorages/checksum.git"
 tags = ["crc", "crc32", "adler32", "redundancy", "error", "checking", "error-checking"]
