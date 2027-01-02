@@ -1,0 +1,50 @@
+name = "covex"
+description = "Ada/SPARK formal verification and compliance toolkit"
+version = "1.83.0"
+project-files = ["adacovex.gpr"]
+# When a consumer declares covex as a dependency, auto-with this project so the
+# adacovex executable is compiled into the consumer build (producing bin/adacovex
+# and a `covex` symlink via the [environment] PATH.prepend below). Without this,
+# a consumer doing `covex = "*"` then `alr build` never compiles adacovex and
+# `alr exec -- adacovex` finds no binary. This is what makes the published crate
+# self-contained for `make prove`/`make badges`/etc. in dependent projects.
+# Boolean form only: alr < 2.2 rejects the string form auto-gpr-with = "adacovex.gpr".
+auto-gpr-with = true
+long-description = """
+Ada/SPARK CLI toolkit for coverage analysis, proof verification,
+test-result parsing, multi-standard safety-compliance assessment (DO-178C /
+ISO 26262 / IEC 62304), and interactive dashboards.
+
+Assess: adacovex lets you assess your codebase in detail. Test coverage, proof statement coverage, docstring coverage with Shields.io style status badges that fit nicely in a README. Cyclomatic complexity checks to reduce potential technical debt.
+
+Differential: adacovex lets you perform differential assessment using --compare-base / --coverage-delta across git, Mercurial, Subversion, Fossil. It snapshots the base revision without touching your working tree.
+
+Audit: adacovex makes dependency audits easier, by parsing lockfiles to generate CycloneDX and SPDX Software Bill of Materials (SBOMs), with language support on par with the well-established syft (we of course support Ada, unlike syft).
+
+Compliance: adacovex lets you check whether your code is ready for certification. It lets you do code checks for software safety standards like DO-178C, ISO 26262, IEC 62304. These are standards in the aviation, automotive and medical industries respectively. The process of creating HLR, LLR tags will result in a better understanding of the codebase's requirements. 
+
+Out of the box: adacovex prioritises sensible defaults (like caching), while letting you customise it with flag overrides and a configuration file. When in doubt, the documentation is bundled and also available online.
+
+Verification: adacovex invokes gnatprove for proving and uses its output to track SPARK assurance levels (Stone through Gold/Platinum), among other things.
+
+Extension: adacovex provides further useful additional context to gnatprove output, e.g. with compiler-like diagnostic messages. It also lets you write patched proofs on top of vendored Ada dependencies, without having to modify them.
+
+eXperience: adacovex was made with developer experience in mind. It tries to feel familiar to those who have used Linux/UNIX command line interfaces (CLI). There are helpers to populate/update man and tldr page entries. In UNIX tradition text stdout and CLI ergonomics are taken seriously, while still catering to the more modern expectations for developer experience.
+"""
+
+authors = ["bladeacer"]
+maintainers = ["bladeacer <wg.nick.exe@gmail.com>"]
+maintainers-logins = ["bladeacer"]
+licenses = "Apache-2.0"
+website = "https://github.com/bladeacer/adacovex"
+tags = ["ada", "spark", "formal-verify", "cli", "gnatprove", "sbom", "tests", "code-coverage", "do-178c", "iso-26262", "iec-62304", "asil", "compliance", "developer-tools"]
+
+executables = ["adacovex"]
+
+[environment]
+PATH.prepend = "${CRATE_ROOT}/bin"
+
+[origin]
+commit = "b8e40faab569537f19cda7182c792b26e77fcd3d"
+url = "git+https://github.com/bladeacer/adacovex.git"
+
