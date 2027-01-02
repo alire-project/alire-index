@@ -1,0 +1,18 @@
+name = "kilohinta"
+description = "Compare grocery offers by price per kilo (EUR/kg)"
+version = "1.0.0"
+
+project-files = ["kilohinta.gpr"]
+
+authors = ["Kahvi Tarjous"]
+maintainers = ["Kahvi Tarjous <info@kahvitarjous.com>"]
+maintainers-logins = ["kahvitarjous"]
+licenses = "MIT"
+website = "https://kahvitarjous.com/kahvin-kilohinta/"
+tags = ["grocery", "price", "kilohinta"]
+
+[[depends-on]]
+gnat = ">=2016"
+
+[origin]
+url = "https://github.com/kahvitarjous/kilohinta-ada/archive/refs/tags/v1.0.0.tar.gz"
