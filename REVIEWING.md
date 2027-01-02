@@ -24,6 +24,12 @@ To respond to a harmful release that is already in the index, see
 - [ ] Inspect the submitted manifest for anything untoward.
 - [ ] For repeat releases, check the Diff workflow output to quickly spot the
       important changes against the previous release.
+- [ ] If the auto-merge bot says that the account has not published the crate
+      before, confirm who it is before approving. The login being in
+      `maintainers-logins` is not enough, as somebody else may have taken it
+      after its owner renamed or deleted their account. Ask for confirmation
+      through a channel other than GitHub (e.g. the email in `maintainers`),
+      or from another maintainer of the crate. If in doubt, do not merge.
 - [ ] Tags are meaningful and descriptive.
 - [ ] `gpr-set-externals` settings are appropriate (see Common pitfalls below).
 - [ ] System library dependencies are declared and not left implicit. If a

@@ -15,6 +15,10 @@ A PR is merged automatically if all of these hold:
   the index. Withdrawals (setting `available = false` in an existing release)
   are also accepted.
 - You are listed in `maintainers-logins` of the latest release of each crate.
+- Some earlier release of each crate was submitted from your same GitHub
+  account (not just with the same login, as logins can change hands). If you
+  are a new co-maintainer, your first release of the crate is reviewed
+  manually, and later ones are merged automatically.
 - Each version is a valid semantic version that is new to the index, even
   when build metadata (`+...`) is ignored.
 - Repository origins are on a trusted host: GitHub,
