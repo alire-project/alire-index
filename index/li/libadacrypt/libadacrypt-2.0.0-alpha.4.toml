@@ -1,0 +1,62 @@
+# The crate is "libadacrypt", like the library (the Alire policies advise
+# against crate names that begin with "ada"); its project file is
+# adacrypt.gpr and its root package Adacrypt.
+name = "libadacrypt"
+description = "Constant-time, SPARK-verified interoperable cryptography in pure Ada"
+long-description = """
+libadacrypt, the Ada Crypto Library 2.0: standardised cryptographic
+primitives in SPARK, free of C dependencies, constant-time and usable on
+full as well as light runtimes: AES, AES-GCM, AES-GCM-SIV, AES-SIV,
+AES-CMAC, the AES-CMAC KDF of SP 800-108r1, AES-KW and AES-KWP, AES-CMAC
+for AUTOSAR SecOC, SHA-2, BLAKE2b, Argon2id, CTR_DRBG and a
+fast-key-erasure generator, with self-tests, fault detection and a
+high-integrity profile.
+
+This is pre-release software. Use at your own risk; see the README.
+"""
+version = "2.0.0-alpha.4"
+authors = ["Christian Forler"]
+maintainers = ["Christian Forler <cforler@posteo.de>"]
+maintainers-logins = ["cforler"]
+licenses = "Apache-2.0"
+website = "https://github.com/cforler/libadacrypt"
+tags = ["cryptography", "crypto", "spark", "aes", "embedded"]
+
+project-files = ["adacrypt.gpr"]
+
+# GNAT 14 or later: the contracts use Exceptional_Cases and
+# Always_Terminates, and the profile high_integrity uses stack scrubbing
+# by the compiler (-fstrub). Tested with GNAT 16 (see the CI workflow).
+[[depends-on]]
+gnat = ">=14"
+
+# Tested on Linux only (x86-64 and AArch64, see the CI workflow): the
+# entropy source of the variant "linux" is getrandom, and the hardening
+# switches assume a GNU/Linux toolchain. Other systems once they are in CI.
+[available.'case(os)']
+linux = true
+'...' = false
+
+[gpr-externals]
+ADACRYPT_RANDOM = ["linux", "none"]
+ADACRYPT_PROFILE = ["full", "high_integrity"]
+ADACRYPT_ARCH = ["64", "32", "portable", "aesni"]
+ADACRYPT_BUILD_MODE = ["dev", "release"]
+ADACRYPT_HARDENING = ["x86_64", "aarch64", "generic", "none"]
+ADACRYPT_STACK_SCRUB = ["on", "off"]
+ADACRYPT_STRUB = ["off", "all"]
+ADACRYPT_FAULT = ["off", "detect", "inject"]
+
+# Hardening of the compiled code against attacks on the program that uses
+# the library (see adacrypt.gpr): chosen by the architecture of the
+# machine that builds. Cross-compiling for Linux on another architecture:
+# set ADACRYPT_HARDENING for the target (see README, "Hardening").
+[gpr-set-externals.'case(host-arch)']
+x86-64 = { ADACRYPT_HARDENING = "x86_64" }
+aarch64 = { ADACRYPT_HARDENING = "aarch64" }
+'...' = { ADACRYPT_HARDENING = "generic" }
+
+[origin]
+commit = "c2eede67456ee2328b3a5ddb76634d4ab65580c3"
+url = "git+https://github.com/cforler/libadacrypt.git"
+
